@@ -3,4 +3,7 @@ __pycache__/
 *.pyc
 .env
 ml_models/*.pkl
+backend/ml_models/*.pkl
+deploy.zip
+deploy_tmp/
 
