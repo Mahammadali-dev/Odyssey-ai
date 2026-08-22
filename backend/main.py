@@ -48,6 +48,8 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+from fastapi.staticfiles import StaticFiles
+
 # CORS middleware for frontend
 app.add_middleware(
     CORSMiddleware,
@@ -63,8 +65,13 @@ app.include_router(case_file.router, prefix="/api/analyze", tags=["Case File"])
 app.include_router(diseases.router, prefix="/api/diseases", tags=["Diseases"])
 app.include_router(whatsapp.router, tags=["WhatsApp"])
 
+# Mount static frontend
+frontend_path = os.path.join(os.path.dirname(__file__), "..", "frontend")
+if os.path.exists(frontend_path):
+    app.mount("/", StaticFiles(directory=frontend_path, html=True), name="frontend")
 
-@app.get("/")
+
+@app.get("/api")
 async def root():
     return {
         "name": "Odyssey",
