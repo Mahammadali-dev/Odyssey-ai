@@ -55,9 +55,27 @@
         .font-code-value { font-family: 'JetBrains Mono', monospace; }
     </style>
 </head>
-<body class="bg-background text-on-background min-h-screen flex">
-<!-- SideNavBar -->
-<nav class="fixed left-0 top-0 h-full w-sidebar_width bg-inverse-surface dark:bg-surface-container-lowest shadow-md flex flex-col py-lg z-40">
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row">
+  <!-- TopNavBar (Mobile Only) -->
+<header class="md:hidden flex justify-between items-center px-lg py-md w-full z-50 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="font-headline-sm text-headline-sm font-bold text-primary flex items-center gap-2">Odyssey Pro</div>
+<div class="relative">
+<div class="flex items-center gap-md cursor-pointer" onclick="document.getElementById('profile-dropdown-mobile').classList.toggle('hidden')">
+<span class="text-body-md font-body-md">Dr. Smith</span>
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">AS</div>
+</div>
+<div id="profile-dropdown-mobile" class="hidden absolute right-0 top-full mt-2 w-48 bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-lg z-50 overflow-hidden">
+<a href="index.html" class="flex items-center gap-md px-4 py-3 hover:bg-surface-container-low transition-colors text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-[20px]">home</span> Home
+</a>
+<a href="login.html" class="flex items-center gap-md px-4 py-3 hover:bg-error-container/30 transition-colors text-error font-body-md text-body-md border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px]">logout</span> Logout
+</a>
+</div>
+</div>
+</header>
+  <!-- SideNavBar -->
+<nav class="hidden md:flex fixed left-0 top-0 h-full w-sidebar_width bg-inverse-surface dark:bg-surface-container-lowest shadow-md flex-col py-lg z-40">
 <div class="px-xl mb-xl">
 <div class="font-headline-sm text-headline-sm text-on-primary-fixed dark:text-primary mb-unit">Odyssey Pro</div>
 <div class="font-data-label text-data-label text-surface-variant/70 font-normal">Medical triage lab</div>
@@ -102,7 +120,7 @@
 </div>
 </nav>
 <!-- Main Content Area -->
-<main class="ml-sidebar_width flex-1 flex flex-col min-h-screen">
+<main class="md:ml-sidebar_width flex-1 flex flex-col min-h-screen">
 <header class="h-20 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 sticky top-0 z-30 flex items-center justify-between px-lg">
 <div class="flex items-center gap-lg">
 <h1 class="font-headline-sm text-headline-sm text-on-surface">New Triage Evaluation</h1>

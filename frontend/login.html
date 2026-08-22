@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="h-full" lang="en"><head>
+<html class="min-h-screen" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Odyssey - Login</title>
@@ -104,7 +104,7 @@
         input { font-family: 'JetBrains Mono', monospace !important; }
       </style>
 </head>
-<body class="bg-surface h-full flex flex-col items-center justify-center p-md relative">
+<body class="bg-surface min-h-screen flex flex-col items-center justify-center p-md relative">
 <main class="w-full max-w-md bg-surface-container-lowest rounded border border-surface-variant shadow-[0_4px_16px_rgba(0,0,0,0.05)] p-xl relative overflow-hidden">
 <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-primary-container to-primary"></div>
 <header class="text-center mb-xl">
@@ -149,7 +149,7 @@
 <span class="absolute left-[48px] font-body-lg text-body-lg text-on-surface border-r border-outline-variant pr-sm mr-sm">+91</span>
 <input class="w-full bg-surface-container-lowest border border-outline-variant rounded py-md pl-[100px] pr-md font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="phone" placeholder="Enter mobile number" type="tel"/>
 </div>
-<button class="w-full bg-primary-container text-on-primary-container font-data-label text-data-label rounded-full py-md mt-sm tracking-widest hover:bg-primary transition-colors active:scale-[0.98]" onclick="showOtp()" type="button">
+<button id="send-otp-btn" class="w-full bg-primary-container text-on-primary-container font-data-label text-data-label rounded-full py-md mt-sm tracking-widest hover:bg-primary transition-colors active:scale-[0.98]" onclick="showOtp()" type="button">
                     Send OTP
                 </button>
 </div>
@@ -162,7 +162,7 @@
 <input class="w-xl h-xl text-center bg-surface-container-lowest border border-outline-variant rounded font-code-value text-code-value text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" maxlength="1" type="text"/>
 <input class="w-xl h-xl text-center bg-surface-container-lowest border border-outline-variant rounded font-code-value text-code-value text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" maxlength="1" type="text"/>
 </div>
-<button class="w-full bg-primary-container text-on-primary-container font-data-label text-data-label rounded-full py-md mt-sm tracking-widest hover:bg-primary transition-colors flex items-center justify-center gap-sm active:scale-[0.98]" type="button" onclick="window.location.href = currentRole === 'doctor' ? 'doctor.html' : 'patient.html'">
+<button id="verify-otp-btn" class="w-full bg-primary-container text-on-primary-container font-data-label text-data-label rounded-full py-md mt-sm tracking-widest hover:bg-primary transition-colors flex items-center justify-center gap-sm active:scale-[0.98]" type="button" onclick="verifyOtp()">
 <span class="material-symbols-outlined text-[16px]">login</span> Login
                 </button>
 <div class="text-center mt-sm">
@@ -186,62 +186,157 @@
             to { opacity: 1; transform: translateY(0); }
         }
     </style>
-<script>
-        function showOtp() {
-            document.getElementById('phone-step').classList.add('hidden');
-            document.getElementById('phone-step').classList.remove('flex');
-            document.getElementById('otp-step').classList.remove('hidden');
-            document.getElementById('otp-step').classList.add('flex');
-            const firstOtpInput = document.querySelector('#otp-step input');
-            if(firstOtpInput) setTimeout(() => firstOtpInput.focus(), 50);
+<div id="recaptcha-container"></div>
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getAuth, RecaptchaVerifier, signInWithPhoneNumber } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+    // TODO: Replace with your actual Firebase config
+    const firebaseConfig = {
+      apiKey: "AIzaSyBSWjVJHqUwIOCyxLt9JxhoVZqW3aPw3-M",
+      authDomain: "odyssey-ai-65ce8.firebaseapp.com",
+      projectId: "odyssey-ai-65ce8",
+      storageBucket: "odyssey-ai-65ce8.firebasestorage.app",
+      messagingSenderId: "119439966436",
+      appId: "1:119439966436:web:a8e57f44b4987127adecf1",
+      measurementId: "G-B62T3VHBPL"
+    };
+
+    let app, auth, confirmationResultObj;
+
+    try {
+        app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        auth.useDeviceLanguage();
+    } catch (e) {
+        console.warn("Firebase not initialized yet. Waiting for keys.");
+    }
+
+    window.currentRole = 'patient';
+
+    window.selectRole = function(role) {
+        window.currentRole = role;
+        const btnPatient = document.getElementById('btn-patient');
+        const btnDoctor = document.getElementById('btn-doctor');
+
+        if (role === 'patient') {
+            btnPatient.className = 'flex-1 py-sm font-data-label text-data-label bg-surface-container-lowest text-primary rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-surface-variant transition-all active:scale-95';
+            btnDoctor.className = 'flex-1 py-sm font-data-label text-data-label text-on-surface-variant hover:text-on-surface rounded-full transition-all active:scale-95';
+        } else {
+            btnDoctor.className = 'flex-1 py-sm font-data-label text-data-label bg-surface-container-lowest text-primary rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.05)] border border-surface-variant transition-all active:scale-95';
+            btnPatient.className = 'flex-1 py-sm font-data-label text-data-label text-on-surface-variant hover:text-on-surface rounded-full transition-all active:scale-95';
         }
-        function showPhone() {
-            document.getElementById('otp-step').classList.add('hidden');
-            document.getElementById('otp-step').classList.remove('flex');
-            document.getElementById('phone-step').classList.remove('hidden');
-            document.getElementById('phone-step').classList.add('flex');
+    }
+
+    function initRecaptcha() {
+        if (!window.recaptchaVerifier && auth) {
+            window.recaptchaVerifier = new RecaptchaVerifier(auth, 'send-otp-btn', {
+                'size': 'invisible',
+                'callback': (response) => {}
+            });
         }
-        const otpInputs = document.querySelectorAll('#otp-step input');
-        otpInputs.forEach((input, index) => {
-            input.addEventListener('input', (e) => {
-                if (e.target.value.length === 1 && index < otpInputs.length - 1) {
-                    otpInputs[index + 1].focus();
-                }
+    }
+
+    window.showOtp = function() {
+        const phone = document.getElementById('phone').value.trim();
+        if (!phone) {
+            alert('Please enter a valid phone number');
+            return;
+        }
+
+        // Dummy bypass if Firebase isn't configured yet
+        if (firebaseConfig.apiKey === "YOUR_API_KEY") {
+            alert("Firebase not configured! Using mock OTP bypass for now.");
+            transitionToOtp();
+            return;
+        }
+
+        const btn = document.getElementById('send-otp-btn');
+        btn.innerText = "Sending...";
+        btn.disabled = true;
+
+        const formattedPhone = phone.startsWith('+') ? phone : '+91' + phone;
+        initRecaptcha();
+
+        signInWithPhoneNumber(auth, formattedPhone, window.recaptchaVerifier)
+            .then((result) => {
+                window.confirmationResultObj = result;
+                transitionToOtp();
+                btn.innerText = "Send OTP";
+                btn.disabled = false;
+            }).catch((error) => {
+                console.error("SMS not sent", error);
+                alert("Failed to send SMS. Ensure Firebase config is correct.");
+                btn.innerText = "Send OTP";
+                btn.disabled = false;
             });
-            input.addEventListener('keydown', (e) => {
-                if (e.key === 'Backspace' && e.target.value === '' && index > 0) {
-                    otpInputs[index - 1].focus();
-                }
-            });
+    }
+
+    function transitionToOtp() {
+        document.getElementById('phone-step').classList.add('hidden');
+        document.getElementById('phone-step').classList.remove('flex');
+        document.getElementById('otp-step').classList.remove('hidden');
+        document.getElementById('otp-step').classList.add('flex');
+        document.getElementById('role-toggle').classList.add('hidden');
+        const firstOtpInput = document.querySelector('#otp-step input');
+        if(firstOtpInput) setTimeout(() => firstOtpInput.focus(), 50);
+    }
+
+    window.showPhone = function() {
+        document.getElementById('otp-step').classList.add('hidden');
+        document.getElementById('otp-step').classList.remove('flex');
+        document.getElementById('phone-step').classList.remove('hidden');
+        document.getElementById('phone-step').classList.add('flex');
+        document.getElementById('role-toggle').classList.remove('hidden');
+        document.querySelectorAll('#otp-step input').forEach(input => input.value = '');
+    }
+
+    window.verifyOtp = function() {
+        const inputs = document.querySelectorAll('#otp-step input');
+        let code = '';
+        inputs.forEach(input => code += input.value);
+
+        if (code.length !== 4 && code.length !== 6) {
+            alert('Please enter the full OTP.');
+            return;
+        }
+
+        if (firebaseConfig.apiKey === "YOUR_API_KEY") {
+            window.location.href = window.currentRole === 'doctor' ? 'doctor.html' : 'patient.html';
+            return;
+        }
+
+        const verifyBtn = document.getElementById('verify-otp-btn');
+        verifyBtn.disabled = true;
+        
+        window.confirmationResultObj.confirm(code).then((result) => {
+            window.location.href = window.currentRole === 'doctor' ? 'doctor.html' : 'patient.html';
+        }).catch((error) => {
+            alert("Invalid OTP code.");
+            verifyBtn.disabled = false;
         });
-        // Role toggle
-        let currentRole = 'patient';
-        const activeClasses = ['bg-surface-container-lowest', 'text-primary', 'shadow-[0_2px_8px_rgba(0,0,0,0.05)]', 'border', 'border-surface-variant'];
-        const inactiveClasses = ['text-on-surface-variant', 'hover:text-on-surface'];
+    }
 
-        function selectRole(role) {
-            currentRole = role;
-            const btnPatient = document.getElementById('btn-patient');
-            const btnDoctor = document.getElementById('btn-doctor');
+    // Role toggle on load
+    const urlParams = new URLSearchParams(window.location.search);
+    const roleParam = urlParams.get('role');
+    if (roleParam === 'doctor') {
+        window.selectRole('doctor');
+    }
 
-            if (role === 'patient') {
-                activeClasses.forEach(c => btnPatient.classList.add(c));
-                inactiveClasses.forEach(c => btnPatient.classList.remove(c));
-                activeClasses.forEach(c => btnDoctor.classList.remove(c));
-                inactiveClasses.forEach(c => btnDoctor.classList.add(c));
-            } else {
-                activeClasses.forEach(c => btnDoctor.classList.add(c));
-                inactiveClasses.forEach(c => btnDoctor.classList.remove(c));
-                activeClasses.forEach(c => btnPatient.classList.remove(c));
-                inactiveClasses.forEach(c => btnPatient.classList.add(c));
+    // OTP Input logic
+    const otpInputs = document.querySelectorAll('#otp-step input');
+    otpInputs.forEach((input, index) => {
+        input.addEventListener('input', (e) => {
+            if (e.target.value.length === 1 && index < otpInputs.length - 1) {
+                otpInputs[index + 1].focus();
             }
-        }
-
-        // Read ?role= from URL on page load
-        const urlParams = new URLSearchParams(window.location.search);
-        const roleParam = urlParams.get('role');
-        if (roleParam === 'doctor') {
-            selectRole('doctor');
-        }
-    </script>
+        });
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'Backspace' && e.target.value === '' && index > 0) {
+                otpInputs[index - 1].focus();
+            }
+        });
+    });
+</script>
 </body></html>
