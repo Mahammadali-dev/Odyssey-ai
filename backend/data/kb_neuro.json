@@ -1,0 +1,751 @@
+{
+  "Huntington Disease": {
+    "orpha_code": "399",
+    "description": "A rare, inherited neurodegenerative disorder characterized by chorea, cognitive decline, and psychiatric symptoms.",
+    "hpo_terms": ["HP:0001251", "HP:0002072", "HP:0001268"],
+    "marker_patterns": {}
+  },
+  "Spinocerebellar Ataxia Type 1": {
+    "orpha_code": "98755",
+    "description": "An autosomal dominant neurodegenerative disorder characterized by progressive cerebellar ataxia, dysarthria, and bulbar dysfunction.",
+    "hpo_terms": ["HP:0001251", "HP:0001260", "HP:0002066"],
+    "marker_patterns": {}
+  },
+  "Spinocerebellar Ataxia Type 2": {
+    "orpha_code": "98756",
+    "description": "An autosomal dominant cerebellar ataxia characterized by slow saccadic eye movements, neuropathy, and cerebellar ataxia.",
+    "hpo_terms": ["HP:0001251", "HP:0000514", "HP:0009830"],
+    "marker_patterns": {}
+  },
+  "Spinocerebellar Ataxia Type 3 Machado-Joseph": {
+    "orpha_code": "98757",
+    "description": "The most common autosomal dominant ataxia, featuring cerebellar ataxia, external ophthalmoplegia, and pyramidal signs.",
+    "hpo_terms": ["HP:0001251", "HP:0000544", "HP:0007166"],
+    "marker_patterns": {}
+  },
+  "Spinocerebellar Ataxia Type 6": {
+    "orpha_code": "98758",
+    "description": "A relatively pure cerebellar ataxia with late onset, caused by CAG repeat expansions in the CACNA1A gene.",
+    "hpo_terms": ["HP:0001251", "HP:0001260"],
+    "marker_patterns": {}
+  },
+  "Spinocerebellar Ataxia Type 7": {
+    "orpha_code": "94147",
+    "description": "An autosomal dominant cerebellar ataxia uniquely associated with macular degeneration leading to vision loss.",
+    "hpo_terms": ["HP:0001251", "HP:0000505", "HP:0007401"],
+    "marker_patterns": {}
+  },
+  "Friedreich Ataxia": {
+    "orpha_code": "95",
+    "description": "An autosomal recessive neurodegenerative disorder characterized by progressive ataxia, cardiomyopathy, and diabetes.",
+    "hpo_terms": ["HP:0001251", "HP:0001638", "HP:0000819"],
+    "marker_patterns": {
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "Dentatorubral-Pallidoluysian Atrophy": {
+    "orpha_code": "101",
+    "description": "A progressive autosomal dominant cerebellar ataxia with myoclonus, epilepsy, and choreoathetosis.",
+    "hpo_terms": ["HP:0001251", "HP:0001250", "HP:0002072"],
+    "marker_patterns": {}
+  },
+  "Spinal Muscular Atrophy Type 1 Werdnig-Hoffmann": {
+    "orpha_code": "83330",
+    "description": "A severe infantile-onset motor neuron disease causing progressive muscle weakness and respiratory failure.",
+    "hpo_terms": ["HP:0001252", "HP:0003198", "HP:0002093"],
+    "marker_patterns": {}
+  },
+  "Spinal Muscular Atrophy Type 2": {
+    "orpha_code": "83418",
+    "description": "An intermediate form of SMA where children can sit but never walk independently.",
+    "hpo_terms": ["HP:0001252", "HP:0008981", "HP:0001270"],
+    "marker_patterns": {}
+  },
+  "Spinal Muscular Atrophy Type 3 Kugelberg-Welander": {
+    "orpha_code": "83419",
+    "description": "A mild form of SMA presenting in childhood or adolescence, with patients achieving the ability to walk.",
+    "hpo_terms": ["HP:0003198", "HP:0001270"],
+    "marker_patterns": {}
+  },
+  "Spinal Muscular Atrophy Type 4": {
+    "orpha_code": "83420",
+    "description": "An adult-onset motor neuron disease characterized by proximal muscle weakness.",
+    "hpo_terms": ["HP:0003198", "HP:0003236"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Amyotrophic Lateral Sclerosis Familial": {
+    "orpha_code": "803",
+    "description": "A genetic form of ALS causing progressive degeneration of upper and lower motor neurons.",
+    "hpo_terms": ["HP:0003198", "HP:0001270", "HP:0002093"],
+    "marker_patterns": {}
+  },
+  "Hereditary Spastic Paraplegia SPG4": {
+    "orpha_code": "100985",
+    "description": "The most common autosomal dominant form of HSP, causing progressive spasticity in the lower limbs.",
+    "hpo_terms": ["HP:0001258", "HP:0002061"],
+    "marker_patterns": {}
+  },
+  "Hereditary Spastic Paraplegia SPG3A": {
+    "orpha_code": "100984",
+    "description": "An early-onset autosomal dominant spastic paraplegia usually presenting before 10 years of age.",
+    "hpo_terms": ["HP:0001258", "HP:0002061"],
+    "marker_patterns": {}
+  },
+  "Charcot-Marie-Tooth Type 1A": {
+    "orpha_code": "101081",
+    "description": "A demyelinating hereditary motor and sensory neuropathy usually caused by PMP22 duplication.",
+    "hpo_terms": ["HP:0003198", "HP:0009830", "HP:0001288"],
+    "marker_patterns": {}
+  },
+  "Charcot-Marie-Tooth Type 1B": {
+    "orpha_code": "101082",
+    "description": "A demyelinating hereditary motor and sensory neuropathy caused by MPZ gene mutations.",
+    "hpo_terms": ["HP:0003198", "HP:0009830", "HP:0001288"],
+    "marker_patterns": {}
+  },
+  "Charcot-Marie-Tooth Type 2A": {
+    "orpha_code": "99946",
+    "description": "An axonal hereditary motor and sensory neuropathy primarily caused by MFN2 mutations.",
+    "hpo_terms": ["HP:0003198", "HP:0009830", "HP:0001288"],
+    "marker_patterns": {}
+  },
+  "Charcot-Marie-Tooth Type X1": {
+    "orpha_code": "101075",
+    "description": "An X-linked hereditary motor and sensory neuropathy caused by GJB1 mutations.",
+    "hpo_terms": ["HP:0003198", "HP:0009830", "HP:0001288"],
+    "marker_patterns": {}
+  },
+  "Hereditary Sensory Neuropathy Type 1": {
+    "orpha_code": "36386",
+    "description": "An autosomal dominant disorder featuring prominent sensory loss, neuropathic pain, and painless ulcers.",
+    "hpo_terms": ["HP:0009830", "HP:0001288", "HP:0000982"],
+    "marker_patterns": {}
+  },
+  "Adrenoleukodystrophy X-linked": {
+    "orpha_code": "43",
+    "description": "An X-linked peroxisomal disorder characterized by progressive demyelination and adrenal insufficiency.",
+    "hpo_terms": ["HP:0002066", "HP:0001250", "HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH"
+    }
+  },
+  "Adrenomyeloneuropathy": {
+    "orpha_code": "139399",
+    "description": "The adult-onset form of X-linked adrenoleukodystrophy involving the spinal cord and peripheral nerves.",
+    "hpo_terms": ["HP:0002061", "HP:0009830", "HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH"
+    }
+  },
+  "Alexander Disease": {
+    "orpha_code": "58",
+    "description": "A rare astrogliopathy characterized by megalencephaly, developmental delay, and spasticity.",
+    "hpo_terms": ["HP:0000256", "HP:0001263", "HP:0001250"],
+    "marker_patterns": {}
+  },
+  "Canavan Disease": {
+    "orpha_code": "141",
+    "description": "A spongiform leukodystrophy caused by aspartoacylase deficiency leading to NAA accumulation.",
+    "hpo_terms": ["HP:0000256", "HP:0001252", "HP:0001263"],
+    "marker_patterns": {}
+  },
+  "Pelizaeus-Merzbacher Disease": {
+    "orpha_code": "765",
+    "description": "An X-linked hypomyelinating leukodystrophy characterized by nystagmus, spasticity, and cognitive impairment.",
+    "hpo_terms": ["HP:0000639", "HP:0001263", "HP:0001258"],
+    "marker_patterns": {}
+  },
+  "Vanishing White Matter Disease": {
+    "orpha_code": "135",
+    "description": "A leukoencephalopathy featuring chronic progressive and episodic deterioration triggered by stress.",
+    "hpo_terms": ["HP:0001251", "HP:0001258", "HP:0002066"],
+    "marker_patterns": {}
+  },
+  "Megalencephalic Leukoencephalopathy with Subcortical Cysts": {
+    "orpha_code": "2478",
+    "description": "A leukodystrophy characterized by macrocephaly in the first year of life followed by motor deterioration.",
+    "hpo_terms": ["HP:0000256", "HP:0001258", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Dravet Syndrome": {
+    "orpha_code": "33069",
+    "description": "A severe myoclonic epilepsy of infancy, often triggered by fever.",
+    "hpo_terms": ["HP:0001250", "HP:0001249", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Lennox-Gastaut Syndrome": {
+    "orpha_code": "2382",
+    "description": "A severe epileptic encephalopathy characterized by multiple seizure types and cognitive dysfunction.",
+    "hpo_terms": ["HP:0001250", "HP:0001249"],
+    "marker_patterns": {}
+  },
+  "West Syndrome": {
+    "orpha_code": "3451",
+    "description": "An epileptic encephalopathy of infancy consisting of epileptic spasms, hypsarrhythmia, and developmental arrest.",
+    "hpo_terms": ["HP:0001250", "HP:0001263"],
+    "marker_patterns": {}
+  },
+  "Angelman Syndrome": {
+    "orpha_code": "72",
+    "description": "A neurogenetic disorder characterized by severe intellectual disability, ataxia, seizures, and happy demeanor.",
+    "hpo_terms": ["HP:0001249", "HP:0001250", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Rett Syndrome": {
+    "orpha_code": "778",
+    "description": "A neurodevelopmental disorder typically affecting females, causing loss of milestones, stereotypies, and seizures.",
+    "hpo_terms": ["HP:0001249", "HP:0001250", "HP:0002066"],
+    "marker_patterns": {}
+  },
+  "CDKL5 Deficiency Disorder": {
+    "orpha_code": "505652",
+    "description": "An early-onset epileptic encephalopathy associated with severe developmental impairment.",
+    "hpo_terms": ["HP:0001250", "HP:0001249"],
+    "marker_patterns": {}
+  },
+  "Tuberous Sclerosis Complex": {
+    "orpha_code": "805",
+    "description": "A multisystem genetic disease causing benign tumors to grow in the brain and other vital organs.",
+    "hpo_terms": ["HP:0001250", "HP:0001249", "HP:0009830"],
+    "marker_patterns": {}
+  },
+  "Progressive Myoclonus Epilepsy Unverricht-Lundborg": {
+    "orpha_code": "308",
+    "description": "An autosomal recessive progressive myoclonus epilepsy characterized by stimulus-sensitive myoclonus.",
+    "hpo_terms": ["HP:0001250", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Progressive Myoclonus Epilepsy Lafora": {
+    "orpha_code": "501",
+    "description": "A severe, fatal form of progressive myoclonus epilepsy with polyglucosan inclusion bodies.",
+    "hpo_terms": ["HP:0001250", "HP:0002460", "HP:0001249"],
+    "marker_patterns": {}
+  },
+  "Dopa-Responsive Dystonia Segawa": {
+    "orpha_code": "255",
+    "description": "A genetic movement disorder featuring childhood-onset dystonia that dramatically improves with levodopa.",
+    "hpo_terms": ["HP:0001332", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Pantothenate Kinase-Associated Neurodegeneration PKAN": {
+    "orpha_code": "385",
+    "description": "A neurodegeneration with brain iron accumulation featuring progressive dystonia, parkinsonism, and iron deposits in the basal ganglia.",
+    "hpo_terms": ["HP:0001332", "HP:0001258", "HP:0002072"],
+    "marker_patterns": {}
+  },
+  "Neurodegeneration with Brain Iron Accumulation": {
+    "orpha_code": "385",
+    "description": "A group of inherited neurological disorders characterized by abnormal accumulation of iron in the basal ganglia.",
+    "hpo_terms": ["HP:0001332", "HP:0001260", "HP:0001251"],
+    "marker_patterns": {}
+  },
+  "Lesch-Nyhan Syndrome": {
+    "orpha_code": "510",
+    "description": "An X-linked recessive disorder of purine metabolism causing neurobehavioral abnormalities and uric acid overproduction.",
+    "hpo_terms": ["HP:0001249", "HP:0001332", "HP:0000040"],
+    "marker_patterns": {
+      "uric_acid": "HIGH"
+    }
+  },
+  "Ataxia with Vitamin E Deficiency": {
+    "orpha_code": "96",
+    "description": "A rare autosomal recessive neurodegenerative disease characterized by progressive ataxia and vitamin E deficiency.",
+    "hpo_terms": ["HP:0001251", "HP:0009830", "HP:0000639"],
+    "marker_patterns": {}
+  },
+  "Niemann-Pick Type C Neurological": {
+    "orpha_code": "646",
+    "description": "A lysosomal storage disorder with progressive neurological decline, vertical supranuclear gaze palsy, and organomegaly.",
+    "hpo_terms": ["HP:0001251", "HP:0000639", "HP:0001249"],
+    "marker_patterns": {}
+  },
+  "Neuroacanthocytosis": {
+    "orpha_code": "2388",
+    "description": "A group of rare diseases featuring movement disorders, cognitive decline, and acanthocytes in blood.",
+    "hpo_terms": ["HP:0002072", "HP:0001249", "HP:0001332"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Hereditary Hyperekplexia": {
+    "orpha_code": "3197",
+    "description": "A neurological disorder featuring an exaggerated startle response to unexpected stimuli.",
+    "hpo_terms": ["HP:0001250", "HP:0002267"],
+    "marker_patterns": {}
+  },
+  "Duchenne Muscular Dystrophy": {
+    "orpha_code": "98896",
+    "description": "A severe, progressive X-linked muscular dystrophy presenting in early childhood.",
+    "hpo_terms": ["HP:0003198", "HP:0003236", "HP:0001638"],
+    "marker_patterns": {
+      "ck": "HIGH",
+      "ast": "HIGH",
+      "alt": "HIGH"
+    }
+  },
+  "Becker Muscular Dystrophy": {
+    "orpha_code": "98895",
+    "description": "An X-linked muscular dystrophy similar to Duchenne but with a later onset and milder course.",
+    "hpo_terms": ["HP:0003198", "HP:0003236", "HP:0001638"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Myotonic Dystrophy Type 1 Steinert": {
+    "orpha_code": "273",
+    "description": "An autosomal dominant multisystem disorder characterized by myotonia, muscular dystrophy, cataracts, and cardiac defects.",
+    "hpo_terms": ["HP:0003198", "HP:0001638", "HP:0000518"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Myotonic Dystrophy Type 2 PROMM": {
+    "orpha_code": "99734",
+    "description": "An autosomal dominant disorder characterized by proximal muscle weakness, myotonia, and cataracts.",
+    "hpo_terms": ["HP:0003198", "HP:0000518"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Facioscapulohumeral Muscular Dystrophy": {
+    "orpha_code": "269",
+    "description": "A muscular dystrophy that initially affects the muscles of the face, shoulders, and upper arms.",
+    "hpo_terms": ["HP:0003198", "HP:0001260"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Limb-Girdle Muscular Dystrophy Type 2A": {
+    "orpha_code": "267",
+    "description": "An autosomal recessive muscular dystrophy caused by calpain-3 deficiency.",
+    "hpo_terms": ["HP:0003198", "HP:0003236"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Limb-Girdle Muscular Dystrophy Type 2B": {
+    "orpha_code": "268",
+    "description": "An autosomal recessive muscular dystrophy caused by dysferlin deficiency.",
+    "hpo_terms": ["HP:0003198", "HP:0003236"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Emery-Dreifuss Muscular Dystrophy": {
+    "orpha_code": "261",
+    "description": "A condition causing joint contractures, slowly progressive muscle weakness, and cardiac involvement.",
+    "hpo_terms": ["HP:0003198", "HP:0001638", "HP:0002808"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Oculopharyngeal Muscular Dystrophy": {
+    "orpha_code": "270",
+    "description": "An adult-onset disorder characterized by ptosis and dysphagia.",
+    "hpo_terms": ["HP:0003198", "HP:0000508", "HP:0002015"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Congenital Muscular Dystrophy Type 1A Merosin-Deficient": {
+    "orpha_code": "258",
+    "description": "A severe congenital muscular dystrophy associated with white matter abnormalities.",
+    "hpo_terms": ["HP:0003198", "HP:0001252", "HP:0001263"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Myasthenia Gravis Congenital": {
+    "orpha_code": "590",
+    "description": "Inherited disorders of the neuromuscular junction characterized by fatigable muscle weakness.",
+    "hpo_terms": ["HP:0003198", "HP:0000508", "HP:0001260"],
+    "marker_patterns": {}
+  },
+  "Congenital Myopathy Nemaline": {
+    "orpha_code": "607",
+    "description": "A congenital myopathy defined by the presence of nemaline bodies in muscle fibers.",
+    "hpo_terms": ["HP:0003198", "HP:0001252", "HP:0002093"],
+    "marker_patterns": {}
+  },
+  "Congenital Myopathy Central Core": {
+    "orpha_code": "597",
+    "description": "A congenital myopathy associated with RYR1 mutations and susceptibility to malignant hyperthermia.",
+    "hpo_terms": ["HP:0003198", "HP:0001252"],
+    "marker_patterns": {}
+  },
+  "Centronuclear Myopathy": {
+    "orpha_code": "596",
+    "description": "A group of congenital myopathies characterized by central nuclei in muscle fibers.",
+    "hpo_terms": ["HP:0003198", "HP:0001252"],
+    "marker_patterns": {}
+  },
+  "Mitochondrial Myopathy": {
+    "orpha_code": "254803",
+    "description": "A mitochondrial disorder presenting predominantly with muscle weakness and fatigue.",
+    "hpo_terms": ["HP:0003198", "HP:0000544"],
+    "marker_patterns": {
+      "lactate": "HIGH",
+      "ck": "HIGH"
+    }
+  },
+  "Periodic Paralysis Hypokalemic": {
+    "orpha_code": "681",
+    "description": "Episodes of flaccid muscle weakness accompanied by low serum potassium.",
+    "hpo_terms": ["HP:0003198"],
+    "marker_patterns": {
+      "potassium": "LOW"
+    }
+  },
+  "Periodic Paralysis Hyperkalemic": {
+    "orpha_code": "682",
+    "description": "Episodes of flaccid muscle weakness accompanied by high serum potassium.",
+    "hpo_terms": ["HP:0003198"],
+    "marker_patterns": {
+      "potassium": "HIGH"
+    }
+  },
+  "Malignant Hyperthermia Susceptibility": {
+    "orpha_code": "423",
+    "description": "A pharmacogenetic disorder of skeletal muscle calcium regulation triggered by anesthetics.",
+    "hpo_terms": ["HP:0003198", "HP:0002047"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Myofibrillar Myopathy": {
+    "orpha_code": "593",
+    "description": "A group of muscular dystrophies characterized by disintegration of the Z-disk.",
+    "hpo_terms": ["HP:0003198", "HP:0001638"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "GNE Myopathy": {
+    "orpha_code": "602",
+    "description": "An autosomal recessive adult-onset myopathy sparing the quadriceps.",
+    "hpo_terms": ["HP:0003198"],
+    "marker_patterns": {
+      "ck": "HIGH"
+    }
+  },
+  "Congenital Adrenal Hyperplasia 21-Hydroxylase": {
+    "orpha_code": "90794",
+    "description": "The most common form of CAH causing cortisol deficiency and androgen excess.",
+    "hpo_terms": ["HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH",
+      "sodium": "LOW",
+      "potassium": "HIGH"
+    }
+  },
+  "Congenital Adrenal Hyperplasia 11-Hydroxylase": {
+    "orpha_code": "90795",
+    "description": "A form of CAH characterized by androgen excess and hypertension due to mineralocorticoid accumulation.",
+    "hpo_terms": ["HP:0000822"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH",
+      "potassium": "LOW"
+    }
+  },
+  "Addison Disease Autoimmune": {
+    "orpha_code": "85138",
+    "description": "Primary adrenal insufficiency caused by autoimmune destruction of the adrenal cortex.",
+    "hpo_terms": ["HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH",
+      "sodium": "LOW",
+      "potassium": "HIGH"
+    }
+  },
+  "Adrenal Insufficiency Primary Familial": {
+    "orpha_code": "85138",
+    "description": "A genetic form of primary adrenal insufficiency.",
+    "hpo_terms": ["HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH",
+      "sodium": "LOW",
+      "potassium": "HIGH"
+    }
+  },
+  "Multiple Endocrine Neoplasia Type 1": {
+    "orpha_code": "652",
+    "description": "An inherited syndrome characterized by tumors of the parathyroid glands, pancreas, and anterior pituitary.",
+    "hpo_terms": ["HP:0000829", "HP:0002863"],
+    "marker_patterns": {
+      "calcium": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Multiple Endocrine Neoplasia Type 2A": {
+    "orpha_code": "247698",
+    "description": "A syndrome featuring medullary thyroid carcinoma, pheochromocytoma, and hyperparathyroidism.",
+    "hpo_terms": ["HP:0002863"],
+    "marker_patterns": {
+      "calcium": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Multiple Endocrine Neoplasia Type 2B": {
+    "orpha_code": "247709",
+    "description": "Features early-onset medullary thyroid carcinoma, pheochromocytoma, and mucosal neuromas.",
+    "hpo_terms": ["HP:0002863"],
+    "marker_patterns": {}
+  },
+  "Congenital Hypothyroidism": {
+    "orpha_code": "442",
+    "description": "Thyroid hormone deficiency present at birth.",
+    "hpo_terms": ["HP:0000821", "HP:0001263"],
+    "marker_patterns": {
+      "tsh": "HIGH",
+      "t4": "LOW",
+      "t3": "LOW"
+    }
+  },
+  "Thyroid Hormone Resistance": {
+    "orpha_code": "2773",
+    "description": "A rare condition where tissues have reduced responsiveness to thyroid hormone.",
+    "hpo_terms": ["HP:0000821"],
+    "marker_patterns": {
+      "tsh": "HIGH",
+      "t4": "HIGH",
+      "t3": "HIGH"
+    }
+  },
+  "Familial Hypocalciuric Hypercalcemia": {
+    "orpha_code": "405",
+    "description": "An inherited condition causing mild asymptomatic hypercalcemia and hypocalciuria.",
+    "hpo_terms": ["HP:0003072"],
+    "marker_patterns": {
+      "calcium": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Pseudohypoparathyroidism Type 1A": {
+    "orpha_code": "79443",
+    "description": "An imprinting disorder characterized by end-organ resistance to PTH, resulting in hypocalcemia.",
+    "hpo_terms": ["HP:0004322", "HP:0001249", "HP:0002926"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "phosphorus": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Pseudohypoparathyroidism Type 1B": {
+    "orpha_code": "94089",
+    "description": "Isolated renal resistance to PTH without the physical features of Albright hereditary osteodystrophy.",
+    "hpo_terms": ["HP:0002926"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "phosphorus": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Hypoparathyroidism Familial Isolated": {
+    "orpha_code": "2238",
+    "description": "A genetic condition featuring low parathyroid hormone levels.",
+    "hpo_terms": ["HP:0002926", "HP:0001250"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "phosphorus": "HIGH",
+      "pth": "LOW"
+    }
+  },
+  "Autoimmune Polyglandular Syndrome Type 1 APECED": {
+    "orpha_code": "3453",
+    "description": "A rare autoimmune disease characterized by mucocutaneous candidiasis, hypoparathyroidism, and Addison's disease.",
+    "hpo_terms": ["HP:0002926", "HP:0000846"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "pth": "LOW",
+      "cortisol": "LOW",
+      "acth": "HIGH"
+    }
+  },
+  "Autoimmune Polyglandular Syndrome Type 2": {
+    "orpha_code": "3143",
+    "description": "Characterized by Addison's disease combined with autoimmune thyroid disease and/or type 1 diabetes.",
+    "hpo_terms": ["HP:0000846", "HP:0000819"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH"
+    }
+  },
+  "Congenital Hyperinsulinism": {
+    "orpha_code": "657",
+    "description": "A genetic condition of unregulated insulin secretion leading to severe hypoglycemia.",
+    "hpo_terms": ["HP:0001943", "HP:0001250"],
+    "marker_patterns": {
+      "fasting_glucose": "LOW"
+    }
+  },
+  "Familial Glucocorticoid Deficiency": {
+    "orpha_code": "361",
+    "description": "An inherited disorder characterized by resistance to ACTH, leading to isolated cortisol deficiency.",
+    "hpo_terms": ["HP:0000846"],
+    "marker_patterns": {
+      "cortisol": "LOW",
+      "acth": "HIGH"
+    }
+  },
+  "Kallmann Syndrome": {
+    "orpha_code": "478",
+    "description": "Hypogonadotropic hypogonadism associated with anosmia or hyposmia.",
+    "hpo_terms": ["HP:0000135", "HP:0004322"],
+    "marker_patterns": {}
+  },
+  "Diabetes Insipidus Nephrogenic": {
+    "orpha_code": "223",
+    "description": "A disorder characterized by renal resistance to antidiuretic hormone (AVP).",
+    "hpo_terms": ["HP:0000113", "HP:0000822"],
+    "marker_patterns": {
+      "sodium": "HIGH"
+    }
+  },
+  "Diabetes Insipidus Central Familial": {
+    "orpha_code": "178029",
+    "description": "Deficiency of AVP due to destruction or agenesis of the neurohypophysis.",
+    "hpo_terms": ["HP:0000113"],
+    "marker_patterns": {
+      "sodium": "HIGH"
+    }
+  },
+  "MODY Type 1": {
+    "orpha_code": "552",
+    "description": "Maturity-onset diabetes of the young caused by HNF4A mutations.",
+    "hpo_terms": ["HP:0000819"],
+    "marker_patterns": {
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "MODY Type 2": {
+    "orpha_code": "552",
+    "description": "Maturity-onset diabetes of the young caused by GCK mutations.",
+    "hpo_terms": ["HP:0000819"],
+    "marker_patterns": {
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "MODY Type 3": {
+    "orpha_code": "552",
+    "description": "Maturity-onset diabetes of the young caused by HNF1A mutations.",
+    "hpo_terms": ["HP:0000819"],
+    "marker_patterns": {
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "Neonatal Diabetes Mellitus": {
+    "orpha_code": "224",
+    "description": "A monogenic form of diabetes presenting in the first six months of life.",
+    "hpo_terms": ["HP:0000819", "HP:0001250"],
+    "marker_patterns": {
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "Lipodystrophy Congenital Generalized": {
+    "orpha_code": "528",
+    "description": "A severe form of lipodystrophy present from birth, leading to severe insulin resistance.",
+    "hpo_terms": ["HP:0000819", "HP:0002240"],
+    "marker_patterns": {
+      "triglycerides": "HIGH",
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "Lipodystrophy Familial Partial": {
+    "orpha_code": "2348",
+    "description": "A progressive loss of adipose tissue from limbs and trunk, often with accumulation in the face and neck.",
+    "hpo_terms": ["HP:0000819", "HP:0002240"],
+    "marker_patterns": {
+      "triglycerides": "HIGH",
+      "fasting_glucose": "HIGH"
+    }
+  },
+  "Growth Hormone Deficiency Isolated": {
+    "orpha_code": "631",
+    "description": "A condition characterized by a severe lack of growth hormone, resulting in short stature.",
+    "hpo_terms": ["HP:0004322"],
+    "marker_patterns": {
+      "fasting_glucose": "LOW"
+    }
+  },
+  "Laron Syndrome": {
+    "orpha_code": "633",
+    "description": "Growth hormone insensitivity causing severe short stature despite high levels of GH.",
+    "hpo_terms": ["HP:0004322"],
+    "marker_patterns": {
+      "fasting_glucose": "LOW"
+    }
+  },
+  "Hypophosphatasia": {
+    "orpha_code": "436",
+    "description": "An inherited disorder of bone and mineral metabolism caused by deficient alkaline phosphatase activity.",
+    "hpo_terms": ["HP:0002653", "HP:0001250"],
+    "marker_patterns": {
+      "alkaline_phosphatase": "LOW",
+      "calcium": "HIGH"
+    }
+  },
+  "X-linked Hypophosphatemia": {
+    "orpha_code": "89936",
+    "description": "The most common form of hereditary rickets, characterized by renal phosphate wasting.",
+    "hpo_terms": ["HP:0002653", "HP:0004322"],
+    "marker_patterns": {
+      "phosphorus": "LOW",
+      "alkaline_phosphatase": "HIGH"
+    }
+  },
+  "Vitamin D-Dependent Rickets Type 1A": {
+    "orpha_code": "289157",
+    "description": "An autosomal recessive disorder caused by 1-alpha-hydroxylase deficiency.",
+    "hpo_terms": ["HP:0002653", "HP:0004322"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "phosphorus": "LOW",
+      "alkaline_phosphatase": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Vitamin D-Dependent Rickets Type 2A": {
+    "orpha_code": "289176",
+    "description": "Hereditary vitamin D resistant rickets caused by VDR mutations.",
+    "hpo_terms": ["HP:0002653", "HP:0004322", "HP:0002231"],
+    "marker_patterns": {
+      "calcium": "LOW",
+      "phosphorus": "LOW",
+      "alkaline_phosphatase": "HIGH",
+      "pth": "HIGH"
+    }
+  },
+  "Bartter Syndrome": {
+    "orpha_code": "112",
+    "description": "A group of rare genetic disorders of the kidney tubule causing hypokalemia and metabolic alkalosis.",
+    "hpo_terms": ["HP:0000100", "HP:0004322"],
+    "marker_patterns": {
+      "potassium": "LOW"
+    }
+  },
+  "Gitelman Syndrome": {
+    "orpha_code": "358",
+    "description": "An inherited tubulopathy causing hypokalemia, hypomagnesemia, and hypocalciuria.",
+    "hpo_terms": ["HP:0000100"],
+    "marker_patterns": {
+      "potassium": "LOW"
+    }
+  },
+  "Liddle Syndrome": {
+    "orpha_code": "526",
+    "description": "An autosomal dominant disorder featuring severe early-onset hypertension and hypokalemia.",
+    "hpo_terms": ["HP:0000822"],
+    "marker_patterns": {
+      "potassium": "LOW",
+      "sodium": "HIGH"
+    }
+  }
+}

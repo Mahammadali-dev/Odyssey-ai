@@ -1,0 +1,10 @@
+{
+  "hemoglobin": ["hb", "hgb", "hemoglobin", "haemoglobin"],
+  "ferritin": ["ferritin", "serum ferritin"],
+  "ceruloplasmin": ["ceruloplasmin", "serum ceruloplasmin"],
+  "alt": ["alt", "sgpt", "alanine aminotransferase"],
+  "ast": ["ast", "sgot", "aspartate aminotransferase"],
+  "serum_copper": ["serum copper", "copper serum", "cu serum"],
+  "urine_copper_24h": ["urine copper 24h", "24hr urine copper", "urine cu 24 hr"],
+  "bilirubin_total": ["bilirubin total", "total bilirubin", "bili total"]
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Odyssey Health Report</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed":"#d8e2ff",
+                    "outline":"#737686","inverse-surface":"#2d3133","surface-tint":"#0053db",
+                    "surface-container-highest":"#e0e3e5","inverse-primary":"#b4c5ff",
+                    "surface":"#f7f9fb","error-container":"#ffdad6","surface-bright":"#f7f9fb",
+                    "on-error-container":"#93000a","on-surface":"#191c1e","on-surface-variant":"#434655",
+                    "secondary-fixed":"#dae2fd","inverse-on-surface":"#eff1f3",
+                    "secondary-container":"#dae2fd","surface-container":"#eceef0",
+                    "on-tertiary-fixed":"#001a42","on-primary":"#ffffff","outline-variant":"#c3c6d7",
+                    "error":"#ba1a1a","primary-container":"#2563eb","on-primary-fixed-variant":"#003ea8",
+                    "tertiary-fixed-dim":"#adc6ff","surface-variant":"#e0e3e5",
+                    "primary-fixed-dim":"#b4c5ff","secondary-fixed-dim":"#bec6e0",
+                    "on-primary-container":"#eeefff","on-error":"#ffffff","background":"#f7f9fb",
+                    "on-background":"#191c1e","secondary":"#565e74","surface-container-high":"#e6e8ea",
+                    "on-secondary-fixed-variant":"#3f465c","surface-container-lowest":"#ffffff",
+                    "on-tertiary-fixed-variant":"#004395","on-secondary-fixed":"#131b2e",
+                    "on-secondary-container":"#5c647a","primary":"#004ac6",
+                    "on-tertiary-container":"#edf0ff","tertiary":"#0051b1",
+                    "tertiary-container":"#0f69dc","on-tertiary":"#ffffff",
+                    "primary-fixed":"#dbe1ff","surface-container-low":"#f2f4f6",
+                    "on-primary-fixed":"#00174b"
+            },
+            "borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},
+            "spacing":{"lg":"24px","md":"16px","sidebar_width":"280px","max_content_width":"1440px","xs":"4px","unit":"4px","sm":"8px","xl":"48px"},
+            "fontFamily":{"body-lg":["DM Sans"],"body-md":["DM Sans"],"code-value":["JetBrains Mono"],"headline-md":["Syne"],"headline-sm":["Syne"],"display-lg":["Syne"],"data-label":["JetBrains Mono"]},
+            "fontSize":{
+                    "body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],
+                    "body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}],
+                    "code-value":["18px",{"lineHeight":"1","letterSpacing":"-0.05em","fontWeight":"500"}],
+                    "headline-md":["32px",{"lineHeight":"1.2","fontWeight":"700"}],
+                    "headline-sm":["24px",{"lineHeight":"1.3","fontWeight":"600"}],
+                    "display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"800"}],
+                    "data-label":["12px",{"lineHeight":"1","fontWeight":"700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'DM Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Syne', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-lg py-md max-w-max_content_width mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">hub</span> Odyssey
+</div>
+<div class="font-data-label text-data-label text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">schedule</span> Generated: 2024-10-27 14:32 UTC
+</div>
+</header>
+<main class="flex-grow pt-24 pb-lg px-md sm:px-lg max-w-3xl mx-auto w-full flex flex-col gap-lg">
+<div class="text-center mb-lg">
+<h1 class="font-display-lg text-display-lg mb-sm">Your Odyssey report</h1>
+</div>
+<div class="flex justify-center mb-md gap-md">
+<button class="flex items-center gap-sm px-md py-sm bg-surface-container-lowest border border-outline-variant rounded font-data-label text-data-label hover:bg-surface-container-low transition-colors" onclick="window.print()"><span class="material-symbols-outlined text-sm">print</span>Print this page</button>
+<button class="flex items-center gap-sm px-md py-sm bg-primary text-on-primary border border-primary rounded font-data-label text-data-label hover:bg-primary/90 transition-colors" onclick="navigator.clipboard.writeText(window.location.href); alert('URL copied to clipboard!')"><span class="material-symbols-outlined text-sm">share</span>Share this page</button>
+</div>
+<!-- Main Finding Card -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] relative overflow-hidden transition-transform hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(0,0,0,0.1)] duration-300">
+<div class="absolute top-0 left-0 w-1 h-full bg-error"></div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-md border-b border-outline-variant pb-md mb-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm mb-xs">Primary finding</h2>
+<p class="font-body-lg text-body-lg text-error font-bold">Wilson Disease — 97% confidence</p>
+</div>
+<div class="bg-surface text-center p-sm rounded border border-outline-variant min-w-[120px]">
+<span class="font-data-label text-data-label text-on-surface-variant block mb-xs">CONFIDENCE</span>
+<span class="font-code-value text-code-value text-primary">97.0%</span>
+<div class="w-full bg-surface-container-high h-1 rounded-full mt-1 overflow-hidden"><div class="bg-primary h-full" style="width: 97.0%"></div></div>
+</div>
+</div>
+<div class="font-body-md text-body-md space-y-sm text-on-surface-variant">
+<p><strong>Evidence:</strong></p>
+<ul class="list-none space-y-xs ml-sm">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span>Ceruloplasmin is low (5.2 mg/dL, normal: 20-60).</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span>Bilirubin is elevated (2.8 mg/dL, 2.3x above normal).</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Interpretation -->
+<div class="bg-surface-container-low rounded border border-outline-variant p-lg">
+<h3 class="font-headline-sm text-headline-sm mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">info</span> What this means
+</h3>
+<p class="font-body-lg text-body-lg text-on-surface">
+Wilson Disease means your body is holding onto too much copper. Over time this can hurt your liver and brain. The good news — it's treatable if caught early.
+</p>
+</div>
+<!-- Next Steps -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-lg">
+<h3 class="font-headline-sm text-headline-sm mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">directions</span> Recommended next steps
+</h3>
+<div class="flex flex-col gap-sm mt-md">
+<div class="flex items-start gap-md p-md bg-surface rounded border border-outline-variant">
+<div class="bg-primary-container text-on-primary-container rounded-full w-8 h-8 flex items-center justify-center font-code-value text-code-value shrink-0">1</div>
+<div>
+<h4 class="font-body-lg text-body-lg font-bold mb-xs">Consult physician</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Schedule a follow-up with your primary care provider within 48-72 hours to discuss these findings.</p>
+</div>
+</div>
+<div class="flex items-start gap-md p-md bg-surface rounded border border-outline-variant">
+<div class="bg-primary-container text-on-primary-container rounded-full w-8 h-8 flex items-center justify-center font-code-value text-code-value shrink-0">2</div>
+<div>
+<h4 class="font-body-lg text-body-lg font-bold mb-xs">Secondary lab panel</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Request a comprehensive metabolic panel (CMP) and complete blood count (CBC) to verify AI findings.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full relative border-t border-outline-variant bg-surface-container-low flex flex-col gap-lg px-lg py-xl max-w-max_content_width mx-auto text-center mt-auto">
+<div class="max-w-2xl mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary flex items-center justify-center gap-2 mb-sm">
+<span class="material-symbols-outlined">hub</span> Odyssey
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md italic">Because nobody should wait 7 years for an answer.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md font-bold text-error">Generated by Odyssey AI screening. This is not a medical diagnosis.</p>
+<p class="font-data-label text-data-label text-on-surface-variant mb-sm">© 2024 Odyssey <span class="text-xs ml-2">v1.0.2</span></p>
+<div class="flex justify-center gap-md font-data-label text-data-label text-on-surface-variant">
+<a class="hover:underline decoration-primary transition-opacity duration-200" href="privacy.html" target="_blank">Privacy policy</a>
+<a class="hover:underline decoration-primary transition-opacity duration-200" href="terms.html" target="_blank">Terms of service</a>
+<a class="hover:underline decoration-primary transition-opacity duration-200" href="safety.html" target="_blank">Safety disclaimer</a>
+</div>
+</div>
+</footer>
+</body></html>

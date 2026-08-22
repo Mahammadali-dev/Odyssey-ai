@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Odyssey Pro - Doctor Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed":"#d8e2ff",
+                        "outline":"#737686","inverse-surface":"#2d3133","surface-tint":"#0053db",
+                        "surface-container-highest":"#e0e3e5","inverse-primary":"#b4c5ff",
+                        "surface":"#f7f9fb","error-container":"#ffdad6","surface-bright":"#f7f9fb",
+                        "on-error-container":"#93000a","on-surface":"#191c1e","on-surface-variant":"#434655",
+                        "secondary-fixed":"#dae2fd","inverse-on-surface":"#eff1f3",
+                        "secondary-container":"#dae2fd","surface-container":"#eceef0",
+                        "on-tertiary-fixed":"#001a42","on-primary":"#ffffff","outline-variant":"#c3c6d7",
+                        "error":"#ba1a1a","primary-container":"#2563eb","on-primary-fixed-variant":"#003ea8",
+                        "tertiary-fixed-dim":"#adc6ff","surface-variant":"#e0e3e5",
+                        "primary-fixed-dim":"#b4c5ff","secondary-fixed-dim":"#bec6e0",
+                        "on-primary-container":"#eeefff","on-error":"#ffffff","background":"#f7f9fb",
+                        "on-background":"#191c1e","secondary":"#565e74","surface-container-high":"#e6e8ea",
+                        "on-secondary-fixed-variant":"#3f465c","surface-container-lowest":"#ffffff",
+                        "on-tertiary-fixed-variant":"#004395","on-secondary-fixed":"#131b2e",
+                        "on-secondary-container":"#5c647a","primary":"#004ac6",
+                        "on-tertiary-container":"#edf0ff","tertiary":"#0051b1",
+                        "tertiary-container":"#0f69dc","on-tertiary":"#ffffff",
+                        "primary-fixed":"#dbe1ff","surface-container-low":"#f2f4f6",
+                        "on-primary-fixed":"#00174b"
+                    },
+                    "borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},
+                    "spacing":{"lg":"24px","md":"16px","sidebar_width":"280px","max_content_width":"1440px","xs":"4px","unit":"4px","sm":"8px","xl":"48px"},
+                    "fontFamily":{"body-lg":["DM Sans"],"body-md":["DM Sans"],"code-value":["jetbrainsMono"],"headline-md":["syne"],"headline-sm":["syne"],"display-lg":["syne"],"data-label":["DM Sans"]},
+                    "fontSize":{
+                        "body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],
+                        "body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}],
+                        "code-value":["18px",{"lineHeight":"1","letterSpacing":"-0.05em","fontWeight":"500"}],
+                        "headline-md":["32px",{"lineHeight":"1.2","fontWeight":"700"}],
+                        "headline-sm":["24px",{"lineHeight":"1.3","fontWeight":"600"}],
+                        "display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"800"}],
+                        "data-label":["12px",{"lineHeight":"1","fontWeight":"700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'DM Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-syne { font-family: 'Syne', sans-serif; }
+        .font-code-value { font-family: 'JetBrains Mono', monospace; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<!-- SideNavBar -->
+<nav class="fixed left-0 top-0 h-full w-sidebar_width bg-inverse-surface dark:bg-surface-container-lowest shadow-md flex flex-col py-lg z-40">
+<div class="px-xl mb-xl">
+<div class="font-headline-sm text-headline-sm text-on-primary-fixed dark:text-primary mb-unit">Odyssey Pro</div>
+<div class="font-data-label text-data-label text-surface-variant/70 font-normal">Medical triage lab</div>
+</div>
+<div class="flex-1 space-y-unit">
+<a class="flex items-center gap-md text-surface-variant dark:text-on-surface-variant px-xl py-sm hover:bg-surface-variant/10 dark:hover:bg-primary-container/20 transition-all" href="#">
+<span class="font-data-label text-data-label font-normal">Upload</span>
+</a>
+<a class="flex items-center gap-md text-surface-variant dark:text-on-surface-variant px-xl py-sm hover:bg-surface-variant/10 dark:hover:bg-primary-container/20 transition-all" href="#">
+<span class="font-data-label text-data-label font-normal">History</span>
+</a>
+<a class="flex items-center gap-md text-surface-variant dark:text-on-surface-variant px-xl py-sm hover:bg-surface-variant/10 dark:hover:bg-primary-container/20 transition-all" href="#">
+<span class="font-data-label text-data-label font-normal">Trends</span>
+</a>
+<a class="flex items-center gap-md bg-primary-container text-on-primary-container rounded-l-full ml-md pl-md py-sm active:scale-95 duration-150" href="#">
+<span class="font-data-label text-data-label font-normal">Patient cases</span>
+</a>
+<a class="flex items-center gap-md text-surface-variant dark:text-on-surface-variant px-xl py-sm hover:bg-surface-variant/10 dark:hover:bg-primary-container/20 transition-all" href="#">
+<span class="font-data-label text-data-label font-normal">Triage history</span>
+</a>
+<a class="flex items-center gap-md text-surface-variant dark:text-on-surface-variant px-xl py-sm hover:bg-surface-variant/10 dark:hover:bg-primary-container/20 transition-all" href="#">
+<span class="font-data-label text-data-label font-normal">Analytics</span>
+</a>
+</div>
+<div class="px-xl mt-auto relative">
+<div class="flex items-center gap-md border-t border-outline/30 pt-lg cursor-pointer hover:opacity-80 transition-opacity" onclick="document.getElementById('doc-profile-dropdown').classList.toggle('hidden')">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">AS</div>
+<div>
+<div class="font-data-label text-data-label text-on-primary-fixed">Dr. A. Smith</div>
+<div class="font-data-label text-[10px] text-surface-variant/70 font-normal">Attending</div>
+</div>
+</div>
+<!-- Profile Dropdown (pops up) -->
+<div id="doc-profile-dropdown" class="hidden absolute bottom-full left-4 right-4 mb-2 bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-lg z-50 overflow-hidden">
+<a href="index.html" class="flex items-center gap-md px-4 py-3 hover:bg-surface-container-low transition-colors text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-[20px]">home</span> Home
+</a>
+<a href="login.html" class="flex items-center gap-md px-4 py-3 hover:bg-error-container/30 transition-colors text-error font-body-md text-body-md border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px]">logout</span> Logout
+</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-sidebar_width flex-1 flex flex-col min-h-screen">
+<header class="h-20 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 sticky top-0 z-30 flex items-center justify-between px-lg">
+<div class="flex items-center gap-lg">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">New Triage Evaluation</h1>
+<div class="hidden md:flex gap-sm">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full font-data-label text-data-label font-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">database</span> 510 diseases monitored
+</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-data-label text-data-label font-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 93.6% accuracy
+</span>
+</div>
+</div>
+<div>
+<button class="bg-error text-on-error px-md py-sm rounded-full font-data-label text-data-label flex items-center gap-2 hover:bg-on-error-container transition-colors shadow-sm active:scale-95 duration-150">
+Emergency override
+</button>
+</div>
+</header>
+<div class="flex-1 p-lg max-w-max_content_width w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-lg h-full overflow-y-auto">
+<!-- Left: Patient Case File -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<section class="bg-surface-container-lowest border border-outline-variant/30 rounded p-lg shadow-[0_4px_4px_rgba(0,0,0,0.02)]">
+<h2 class="font-headline-sm text-headline-sm mb-md flex items-center gap-2">Patient case file</h2>
+<div class="border-2 border-dashed border-outline-variant rounded bg-surface p-xl text-center mb-sm hover:border-primary transition-colors cursor-pointer flex flex-col items-center justify-center" id="dropzone" onclick="document.getElementById('file-input').click()">
+<input type="file" id="file-input" multiple accept=".pdf,.jpg,.jpeg,.png,.txt,.dicom,.hl7" class="hidden" onchange="handleFiles(this.files)"/>
+<div class="font-data-label text-data-label text-on-surface mb-1">Drop patient files here</div>
+<div class="font-body-md text-body-md text-on-surface-variant">PDF, DICOM, HL7 supported</div>
+</div>
+<!-- Uploaded files list -->
+<div id="file-list" class="hidden flex flex-col gap-sm mb-lg">
+<div class="flex items-center justify-between">
+<span class="font-data-label text-data-label font-bold text-on-surface-variant">Uploaded files</span>
+<button type="button" onclick="document.getElementById('file-input').click()" class="flex items-center gap-1 text-primary font-data-label text-data-label hover:underline active:scale-95">
+<span class="material-symbols-outlined text-[16px]">add_circle</span> Add more
+</button>
+</div>
+<div id="file-chips" class="flex flex-wrap gap-sm"></div>
+</div>
+<div class="grid grid-cols-2 gap-md mb-xl">
+<div class="flex flex-col gap-xs">
+<label class="font-data-label text-data-label text-on-surface-variant">Patient age</label>
+<input id="patient-age" class="border border-outline-variant rounded p-sm font-code-value text-code-value bg-surface-container-lowest focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Yrs" type="number"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-data-label text-data-label text-on-surface-variant">Biological sex</label>
+<select id="patient-sex" class="border border-outline-variant rounded p-sm font-code-value text-code-value bg-surface-container-lowest focus:ring-1 focus:ring-primary focus:border-primary">
+<option value="">Select</option><option value="male">Male</option><option value="female">Female</option><option value="other">Other</option>
+</select>
+</div>
+</div>
+<button id="submit-btn" onclick="analyzeReport()" type="button" class="w-full bg-primary-container text-on-primary-container rounded-full py-md font-data-label text-data-label hover:bg-primary transition-colors flex justify-center items-center gap-sm active:scale-95 duration-150">
+<span id="submit-text">Run triage analysis</span>
+</button>
+</section>
+</div>
+<!-- Right: AI Triage Results -->
+<div class="lg:col-span-7 flex flex-col gap-lg" id="results-section">
+<!-- Placeholder -->
+<div id="results-placeholder" class="bg-surface-container-lowest border border-outline-variant/30 rounded p-xl flex flex-col items-center justify-center text-center min-h-[500px]">
+<span class="material-symbols-outlined text-[64px] text-outline-variant/40 mb-md">biotech</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface-variant/60 mb-sm">Awaiting patient data</h3>
+<p class="font-body-md text-body-md text-outline">Upload case files and run triage to see results.</p>
+</div>
+<!-- Loading -->
+<div id="results-loading" class="hidden bg-surface-container-lowest border border-outline-variant/30 rounded p-xl flex flex-col items-center justify-center min-h-[500px]">
+<div class="w-12 h-12 border-4 border-primary/20 border-t-primary rounded-full animate-spin mb-lg"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Running triage analysis...</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cross-referencing against 510 conditions and 337 genes.</p>
+</div>
+<!-- Dynamic results -->
+<div id="results-content" class="hidden flex flex-col gap-lg"></div>
+<!-- Error -->
+<div id="results-error" class="hidden bg-error-container/20 border border-error/30 rounded p-xl flex flex-col items-center justify-center min-h-[200px]">
+<span class="material-symbols-outlined text-[48px] text-error mb-md">error</span>
+<h3 class="font-headline-sm text-headline-sm text-error mb-sm">Analysis failed</h3>
+<p id="error-message" class="font-body-md text-body-md text-on-surface-variant text-center"></p>
+<button onclick="resetResults()" class="mt-lg px-6 py-2 bg-primary-container text-on-primary-container rounded-full font-data-label active:scale-95">Retry</button>
+</div>
+</div>
+</div>
+</main>
+<script>
+    let uploadedFiles = [];
+
+    function handleFiles(newFiles) {
+        for (let i = 0; i < newFiles.length; i++) {
+            const exists = uploadedFiles.some(f => f.name === newFiles[i].name && f.size === newFiles[i].size);
+            if (!exists) uploadedFiles.push(newFiles[i]);
+        }
+        renderFileList();
+        document.getElementById('file-input').value = '';
+    }
+
+    function removeFile(index) {
+        uploadedFiles.splice(index, 1);
+        renderFileList();
+    }
+
+    function renderFileList() {
+        const listEl = document.getElementById('file-list');
+        const chipsEl = document.getElementById('file-chips');
+
+        if (uploadedFiles.length === 0) {
+            listEl.classList.add('hidden');
+            chipsEl.innerHTML = '';
+            return;
+        }
+
+        listEl.classList.remove('hidden');
+        chipsEl.innerHTML = uploadedFiles.map((file, i) => {
+            const sizeMB = (file.size / (1024 * 1024)).toFixed(1);
+            const icon = file.name.match(/\.(jpg|jpeg|png)$/i) ? 'image' : 'description';
+            return `<div class="flex items-center gap-sm bg-surface-container-low border border-outline-variant/30 rounded-full px-3 py-1.5 text-body-md text-on-surface group">
+                <span class="material-symbols-outlined text-[16px] text-primary">${icon}</span>
+                <span class="truncate max-w-[140px] font-body-md text-[13px]">${file.name}</span>
+                <span class="text-[11px] text-outline">${sizeMB}MB</span>
+                <button onclick="removeFile(${i})" type="button" class="material-symbols-outlined text-[16px] text-outline hover:text-error transition-colors ml-1 active:scale-90">close</button>
+            </div>`;
+        }).join('');
+    }
+
+    const dropzone = document.getElementById('dropzone');
+    dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropzone.classList.add('border-primary', 'border-solid', 'bg-surface-container-low');
+    });
+    dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('border-primary', 'border-solid', 'bg-surface-container-low');
+    });
+    dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('border-primary', 'border-solid', 'bg-surface-container-low');
+        handleFiles(e.dataTransfer.files);
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', (e) => {
+        const dd = document.getElementById('doc-profile-dropdown');
+        if (dd && !e.target.closest('.relative')) dd.classList.add('hidden');
+    });
+
+    // ─── API INTEGRATION ───
+    const API_BASE = 'http://localhost:8000';
+
+    function showState(state) {
+        ['results-placeholder','results-loading','results-content','results-error'].forEach(id => {
+            document.getElementById(id).classList.add('hidden');
+        });
+        document.getElementById(state).classList.remove('hidden');
+    }
+
+    function resetResults() { showState('results-placeholder'); }
+
+    async function analyzeReport() {
+        if (uploadedFiles.length === 0) {
+            alert('Please upload at least one patient file.');
+            return;
+        }
+
+        const age = document.getElementById('patient-age').value;
+        const sex = document.getElementById('patient-sex').value;
+        const btn = document.getElementById('submit-btn');
+        const btnText = document.getElementById('submit-text');
+
+        btn.disabled = true;
+        btnText.textContent = 'Analyzing...';
+        showState('results-loading');
+
+        try {
+            const formData = new FormData();
+            const endpoint = uploadedFiles.length === 1 ? '/api/analyze/single' : '/api/analyze/case-file';
+
+            if (uploadedFiles.length === 1) {
+                formData.append('file', uploadedFiles[0]);
+            } else {
+                uploadedFiles.forEach(f => formData.append('files', f));
+            }
+
+            if (age) formData.append('age', age);
+            if (sex) formData.append('sex', sex);
+
+            const resp = await fetch(API_BASE + endpoint, { method: 'POST', body: formData });
+
+            if (!resp.ok) {
+                const err = await resp.json().catch(() => ({ detail: 'Server error' }));
+                throw new Error(err.detail || `Error ${resp.status}`);
+            }
+
+            const data = await resp.json();
+            renderResults(data);
+
+        } catch (err) {
+            document.getElementById('error-message').textContent = err.message;
+            showState('results-error');
+        } finally {
+            btn.disabled = false;
+            btnText.textContent = 'Run triage analysis';
+        }
+    }
+
+    function renderResults(data) {
+        const container = document.getElementById('results-content');
+        const results = data.diagnosis_results || [];
+
+        if (results.length === 0) {
+            container.innerHTML = `<div class="bg-surface-container-lowest border border-outline-variant/30 rounded p-xl text-center">
+                <span class="material-symbols-outlined text-[48px] text-green-600 mb-md">check_circle</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">No significant matches</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">No rare disease patterns detected in the uploaded case files.</p>
+            </div>`;
+            showState('results-content');
+            return;
+        }
+
+        const top = results[0];
+        const score = Math.round((top.score || 0) * 100);
+        const orpha = top.orpha_code || top.disease_id || '';
+
+        // Build evidence cards
+        const evidence = top.evidence || {};
+        const evidenceHtml = Object.entries(evidence).slice(0, 6).map(([k, v]) => {
+            const val = typeof v === 'object' ? (v.value || v.status || JSON.stringify(v)) : v;
+            return `<div class="border border-outline-variant/50 rounded p-sm flex items-center gap-sm bg-surface">
+                <span class="font-code-value text-[14px]">${k.replace(/_/g, ' ')}: ${val}</span>
+            </div>`;
+        }).join('');
+
+        // Explanation / next steps
+        const explanation = top.explanation || {};
+        const nextSteps = explanation.clinical_summary || explanation.summary || 'Review evidence markers and consider confirmatory testing.';
+
+        // Other matches
+        const others = results.slice(1, 5);
+        const othersHtml = others.map(r => {
+            const s = Math.round((r.score || 0) * 100);
+            return `<div class="flex items-center gap-md">
+                <div class="w-1/2 font-data-label text-data-label truncate font-normal">${r.disease}</div>
+                <div class="w-1/3 h-2 bg-surface-variant rounded-full overflow-hidden flex"><div class="h-full bg-surface-tint opacity-50" style="width:${s}%"></div></div>
+                <div class="font-code-value text-[12px] w-12 text-right">${s}%</div>
+            </div>`;
+        }).join('');
+
+        container.innerHTML = `
+        <section class="bg-surface-container-lowest border-l-4 border-error rounded p-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col">
+            <div class="flex justify-between items-start mb-lg border-b border-outline-variant/30 pb-md">
+                <div>
+                    <div class="font-data-label text-data-label text-error mb-1 flex items-center gap-1 font-normal">Top match (${score}% confidence)</div>
+                    <h2 class="font-headline-md text-headline-md text-on-surface">${top.disease}</h2>
+                </div>
+                ${orpha ? `<div class="bg-surface border border-outline-variant px-3 py-1 rounded font-code-value text-code-value text-on-surface-variant">${orpha}</div>` : ''}
+            </div>
+            ${evidenceHtml ? `<div class="mb-lg">
+                <h3 class="font-data-label text-data-label text-on-surface-variant mb-md">Key evidence found</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-sm">${evidenceHtml}</div>
+            </div>` : ''}
+            <div class="mb-xl flex-1">
+                <h3 class="font-data-label text-data-label text-on-surface-variant mb-xs">Recommended next steps</h3>
+                <p class="font-body-lg text-body-lg text-on-surface bg-surface-container p-md rounded border border-outline-variant/30">${nextSteps}</p>
+            </div>
+            ${others.length ? `<div class="border-t border-outline-variant/30 pt-lg mt-auto">
+                <h3 class="font-data-label text-data-label text-on-surface-variant mb-md">Other potential matches</h3>
+                <div class="space-y-3 mb-lg">${othersHtml}</div>
+            </div>` : ''}
+            <div class="flex gap-md mb-2">
+                <button onclick="window.print()" class="flex-1 bg-surface-container-high text-on-surface border border-outline-variant rounded-full py-sm font-data-label text-data-label hover:bg-surface-variant transition-colors active:scale-95 duration-150">Export clinical report</button>
+                <button class="flex-1 bg-on-surface text-surface-container-lowest rounded-full py-sm font-data-label text-data-label hover:bg-on-surface-variant transition-colors flex justify-center items-center gap-sm active:scale-95 duration-150">Create referral</button>
+            </div>
+            <div class="text-right">
+                <span class="font-data-label text-[10px] text-surface-variant/70 font-normal">Powered by ML</span>
+            </div>
+        </section>`;
+
+        showState('results-content');
+    }
+</script>
+</body></html>
