@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Odyssey - Smart Triage Assistant</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary":"#ffffff","surface-dim":"#d8dadc","tertiary-fixed":"#d8e2ff",
+                    "outline":"#737686","inverse-surface":"#2d3133","surface-tint":"#0053db",
+                    "surface-container-highest":"#e0e3e5","inverse-primary":"#b4c5ff",
+                    "surface":"#f7f9fb","error-container":"#ffdad6","surface-bright":"#f7f9fb",
+                    "on-error-container":"#93000a","on-surface":"#191c1e","on-surface-variant":"#434655",
+                    "secondary-fixed":"#dae2fd","inverse-on-surface":"#eff1f3",
+                    "secondary-container":"#dae2fd","surface-container":"#eceef0",
+                    "on-tertiary-fixed":"#001a42","on-primary":"#ffffff","outline-variant":"#c3c6d7",
+                    "error":"#ba1a1a","primary-container":"#2563eb","on-primary-fixed-variant":"#003ea8",
+                    "tertiary-fixed-dim":"#adc6ff","surface-variant":"#e0e3e5",
+                    "primary-fixed-dim":"#b4c5ff","secondary-fixed-dim":"#bec6e0",
+                    "on-primary-container":"#eeefff","on-error":"#ffffff","background":"#f7f9fb",
+                    "on-background":"#191c1e","secondary":"#565e74","surface-container-high":"#e6e8ea",
+                    "on-secondary-fixed-variant":"#3f465c","surface-container-lowest":"#ffffff",
+                    "on-tertiary-fixed-variant":"#004395","on-secondary-fixed":"#131b2e",
+                    "on-secondary-container":"#5c647a","primary":"#004ac6",
+                    "on-tertiary-container":"#edf0ff","tertiary":"#0051b1",
+                    "tertiary-container":"#0f69dc","on-tertiary":"#ffffff",
+                    "primary-fixed":"#dbe1ff","surface-container-low":"#f2f4f6",
+                    "on-primary-fixed":"#00174b"
+            },
+            "borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},
+            "spacing":{"lg":"24px","md":"16px","sidebar_width":"280px","max_content_width":"1440px","xs":"4px","unit":"4px","sm":"8px","xl":"48px"},
+            "fontFamily":{"body-lg":["DM Sans","sans-serif"],"body-md":["DM Sans","sans-serif"],"code-value":["jetbrainsMono"],"headline-md":["syne"],"headline-sm":["syne"],"display-lg":["syne"],"data-label":["jetbrainsMono"]},
+            "fontSize":{
+                    "body-lg":["16px",{"lineHeight":"1.6","fontWeight":"400"}],
+                    "body-md":["14px",{"lineHeight":"1.5","fontWeight":"400"}],
+                    "code-value":["18px",{"lineHeight":"1","letterSpacing":"-0.05em","fontWeight":"500"}],
+                    "headline-md":["32px",{"lineHeight":"1.2","fontWeight":"700"}],
+                    "headline-sm":["24px",{"lineHeight":"1.3","fontWeight":"600"}],
+                    "display-lg":["48px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"800"}],
+                    "data-label":["12px",{"lineHeight":"1","fontWeight":"700"}]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .font-serif-display { font-family: 'DM Serif Display', serif; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f7f9fb; }
+        ::-webkit-scrollbar-thumb { background: #c3c6d7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #737686; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-lg py-md mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight flex items-center gap-2">Odyssey <span class="bg-primary/10 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold">Beta</span></span>
+</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#how-it-works">How it works</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="login.html">Login</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden md:inline-flex items-center justify-center px-6 py-2 border border-outline text-on-surface-variant hover:bg-surface-variant transition-colors rounded-full font-body-md text-body-md active:scale-[0.98]" href="login.html">Login</a>
+<a href="login.html" class="inline-flex items-center justify-center px-6 py-2 bg-primary-container text-on-primary-container hover:opacity-90 transition-opacity rounded-full font-body-md text-body-md active:scale-[0.98]">
+                Get started
+</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-24">
+<!-- Hero Section -->
+<section class="relative px-lg py-24 md:py-32 max-w-max_content_width mx-auto flex flex-col items-center text-center">
+<div class="absolute inset-0 pointer-events-none overflow-hidden -z-10">
+<div class="absolute top-0 left-1/4 w-[800px] h-[800px] bg-tertiary-fixed opacity-30 rounded-full blur-3xl transform -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-primary-fixed opacity-20 rounded-full blur-3xl transform translate-x-1/2 translate-y-1/2"></div>
+</div>
+<h1 class="font-serif-display text-5xl md:text-7xl lg:text-[80px] leading-tight text-on-background max-w-4xl mb-6">
+                Your lab reports shouldn't be a mystery.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                We read your medical reports and flag anything that looks off. 510 conditions. 30 seconds. Plain English.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<a href="login.html?role=patient" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary-container text-on-primary-container rounded-full hover:opacity-90 transition-all shadow-sm hover:shadow-md font-body-md text-body-md w-full sm:w-auto active:scale-[0.98]"><div class="flex flex-col items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span>I'm a patient</span>
+</div>
+<span class="text-[10px] normal-case tracking-normal opacity-90 mt-1">Find out what your reports mean</span>
+</div></a>
+<a href="login.html?role=doctor" class="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-outline-variant text-on-surface hover:bg-surface-variant transition-all rounded-full font-body-md text-body-md w-full sm:w-auto active:scale-[0.98]"><div class="flex flex-col items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">stethoscope</span>
+<span>I'm a doctor</span>
+</div>
+<span class="text-[10px] normal-case tracking-normal opacity-70 mt-1">Diagnose your patients faster</span>
+</div></a>
+</div>
+<!-- Hero CSS Mockup -->
+<div class="mt-20 w-full max-w-5xl relative">
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent z-10 h-full w-full pointer-events-none"></div>
+<div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl shadow-xl relative z-0 overflow-hidden flex flex-col h-[500px]">
+<div class="bg-surface-container-high px-4 py-3 border-b border-outline-variant/30 flex items-center gap-4">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full bg-error/40"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary-container/40"></div>
+<div class="w-3 h-3 rounded-full bg-[#25D366]/40"></div>
+</div>
+<div class="flex-grow bg-surface-container-lowest rounded-md px-3 py-1 text-[12px] text-outline font-body-md border border-outline-variant/20">odyssey.health/dashboard</div>
+</div>
+<div class="flex flex-1 overflow-hidden">
+<div class="w-48 border-r border-outline-variant/20 p-4 flex flex-col gap-3 bg-surface-container-low">
+<div class="h-6 w-full bg-outline-variant/20 rounded-full"></div>
+<div class="h-6 w-full bg-outline-variant/20 rounded-full"></div>
+<div class="h-6 w-full bg-outline-variant/20 rounded-full"></div>
+<div class="h-6 w-full bg-outline-variant/20 rounded-full"></div>
+</div>
+<div class="flex-1 p-8 grid grid-cols-2 gap-8 bg-surface-container-lowest">
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xl flex flex-col items-center justify-center gap-4 bg-surface-container-low/50">
+<span class="material-symbols-outlined text-outline-variant text-4xl">upload_file</span>
+<div class="h-4 w-24 bg-outline-variant/20 rounded-full"></div>
+</div>
+<div class="bg-surface border border-outline-variant/30 rounded-xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<div class="h-6 w-20 bg-outline-variant/20 rounded-full"></div>
+<div class="px-3 py-1 bg-primary/10 text-primary text-[12px] font-bold rounded-full">97%</div>
+</div>
+<div class="space-y-2">
+<div class="h-3 w-full bg-outline-variant/20 rounded-full"></div>
+<div class="h-3 w-3/4 bg-outline-variant/20 rounded-full"></div>
+</div>
+<div class="mt-auto flex gap-2">
+<div class="w-4 h-4 rounded-full bg-error/60"></div>
+<div class="w-4 h-4 rounded-full bg-tertiary-container/60"></div>
+<div class="w-4 h-4 rounded-full bg-primary/60"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Safety Banner -->
+<div class="bg-secondary-container/30 border-y border-primary/20 py-sm px-lg text-center">
+<p class="font-body-md text-body-md text-on-surface flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">info</span>
+<span class="font-medium">Heads up — we're a screening tool.</span> Always loop in your doctor before making any decisions.
+</p>
+</div>
+<!-- How It Works -->
+<section class="py-24 px-lg bg-surface max-w-max_content_width mx-auto" id="how-it-works">
+<div class="text-center mb-16">
+<h2 class="font-serif-display text-4xl md:text-5xl text-on-background mb-4">How it works</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 relative overflow-hidden group hover:border-primary/50 transition-all hover:scale-[1.02]">
+<div class="absolute top-0 right-0 w-24 h-24 bg-surface-variant rounded-bl-full opacity-20 -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">1. Upload anything</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Photo, PDF, or screenshot — whatever you've got.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 relative overflow-hidden group hover:border-primary/50 transition-all hover:scale-[1.02]">
+<div class="absolute top-0 right-0 w-24 h-24 bg-surface-variant rounded-bl-full opacity-20 -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">2. We dig through it</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our AI reads every single number on your report and compares it against 510 conditions. It uses an XGBoost model trained on 7,534 real patient records from the CDC.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 relative overflow-hidden group hover:border-primary/50 transition-all hover:scale-[1.02]">
+<div class="absolute top-0 right-0 w-24 h-24 bg-surface-variant rounded-bl-full opacity-20 -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">3. You get a straight answer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">You get a clear, honest answer. What looks normal, what doesn't, and what to bring up with your doctor next time you see them.</p>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-20 px-lg bg-inverse-surface text-inverse-on-surface">
+<div class="max-w-max_content_width mx-auto">
+<div class="flex flex-wrap justify-between gap-y-12 divide-x divide-outline/30">
+<div class="px-4 flex flex-col border-l-4 border-primary w-full sm:w-[20%]">
+<span class="font-code-value text-[40px] md:text-[56px] text-primary-fixed-dim leading-none mb-2">510<span class="text-2xl text-outline-variant">+</span></span>
+<span class="font-data-label text-data-label text-outline-variant uppercase tracking-widest">Conditions checked</span>
+</div>
+<div class="px-8 flex flex-col w-full sm:w-[30%]">
+<span class="font-code-value text-[40px] md:text-[56px] text-on-secondary leading-none mb-2">93.6<span class="text-2xl text-outline-variant">%</span></span>
+<span class="font-data-label text-data-label text-outline-variant uppercase tracking-widest">Accuracy Rate</span>
+</div>
+<div class="px-8 flex flex-col w-full sm:w-[25%]">
+<span class="font-code-value text-[40px] md:text-[56px] text-on-secondary leading-none mb-2">7,534</span>
+<span class="font-data-label text-data-label text-outline-variant uppercase tracking-widest">Records Learned From</span>
+</div>
+<div class="pl-8 flex flex-col relative overflow-hidden w-full sm:w-[25%]">
+<div class="absolute top-0 right-0 h-full w-full opacity-10">
+<svg class="h-full w-full stroke-primary-fixed-dim fill-none" preserveAspectRatio="none" stroke-width="2" viewBox="0 0 100 30">
+<path d="M0,25 C20,25 30,5 50,20 C70,35 80,10 100,5"></path>
+</svg>
+</div>
+<span class="font-code-value text-[40px] md:text-[56px] text-primary-fixed-dim leading-none mb-2">30<span class="text-2xl text-outline-variant">s</span></span>
+<span class="font-data-label text-data-label text-outline-variant uppercase tracking-widest">Time to Results</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Who Is This For -->
+<section class="py-24 px-lg bg-background max-w-max_content_width mx-auto">
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-primary-fixed border border-primary/20 rounded-xl p-10 md:p-12 relative overflow-hidden transition-all hover:scale-[1.02]">
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-primary opacity-5 rounded-full blur-2xl"></div>
+<h3 class="font-headline-md text-headline-md text-on-primary-fixed mb-4">For patients</h3>
+<p class="font-body-lg text-body-lg text-on-primary-fixed-variant mb-6 font-medium">You got a blood report. Half of it makes no sense. We fix that.</p>
+<ul class="space-y-3 font-body-md text-on-primary-fixed-variant list-disc pl-5">
+<li>Upload your blood test, scan, or lab report</li>
+<li>We tell you in simple words if something looks off</li>
+<li>Know exactly what to ask your doctor at your next visit</li>
+<li>Works on WhatsApp — just send a photo</li>
+</ul>
+</div>
+<div class="bg-surface-container-lowest border-2 border-primary/20 rounded-xl p-10 md:p-12 relative overflow-hidden transition-all hover:scale-[1.02]">
+<div class="absolute -left-10 -bottom-10 w-40 h-40 bg-surface-variant opacity-20 rounded-full blur-2xl"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">For doctors</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 font-medium">Your patient has 6 reports from 3 hospitals. We read all of them in 30 seconds.</p>
+<ul class="space-y-3 font-body-md text-on-surface-variant list-disc pl-5">
+<li>Upload all of a patient's reports at once</li>
+<li>AI cross-checks every marker against 510 rare diseases</li>
+<li>Get confidence scores, evidence breakdown, and genetic findings</li>
+<li>Generate referral notes and clinical summaries in one click</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Why It Matters -->
+<section class="py-24 px-lg bg-surface max-w-max_content_width mx-auto" id="about">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="flex-1">
+<h2 class="font-serif-display text-4xl md:text-5xl text-on-background mb-8 leading-tight">Rare doesn't mean invisible.</h2>
+<div class="prose prose-lg prose-p:font-body-lg prose-p:text-body-lg prose-p:text-on-surface-variant max-w-none space-y-6 border-l-4 border-outline-variant pl-6">
+<p>Here's the thing — rare disease patients see 7 different doctors before someone figures out what's wrong. That takes 5 to 7 years.</p>
+<p class="font-medium text-on-surface">Most of these conditions? They show up in a regular blood test. Someone just has to look. That's what we do.</p>
+</div>
+</div>
+<div class="flex-1 w-full">
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-6 shadow-sm relative transition-all hover:scale-[1.02]">
+<div class="h-64 w-full rounded bg-surface relative overflow-hidden border border-outline-variant/20 flex flex-col justify-end p-4 gap-2">
+<div class="flex gap-2 items-end h-full">
+<div class="w-full bg-outline-variant/20 rounded-t h-[20%] transition-all hover:bg-outline-variant/40"></div>
+<div class="w-full bg-outline-variant/20 rounded-t h-[35%] transition-all hover:bg-outline-variant/40"></div>
+<div class="w-full bg-outline-variant/20 rounded-t h-[15%] transition-all hover:bg-outline-variant/40"></div>
+<div class="w-full bg-outline-variant/20 rounded-t h-[40%] transition-all hover:bg-outline-variant/40"></div>
+<div class="w-full bg-outline-variant/20 rounded-t h-[25%] transition-all hover:bg-outline-variant/40"></div>
+<div class="w-full bg-primary/80 rounded-t h-[85%] relative group">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-2 py-1 rounded text-[10px] font-data-label opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">Flagged</div>
+</div>
+<div class="w-full bg-outline-variant/20 rounded-t h-[30%] transition-all hover:bg-outline-variant/40"></div>
+</div>
+<div class="w-full border-t border-outline-variant/30 pt-2 flex justify-between font-data-label text-[10px] text-outline">
+<span>BASELINE</span>
+<span>MARKER PATTERN</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- WhatsApp Section -->
+<section class="py-20 px-lg bg-[#25D366]/10 max-w-max_content_width mx-auto border-y border-[#25D366]/20">
+<div class="flex flex-col md:flex-row items-center gap-8 max-w-4xl mx-auto">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Don't want to use a website? Fine.</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Send a photo of your report to our WhatsApp. You'll get results in the chat. Done.</p>
+<button class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] text-white hover:bg-[#128C7E] transition-colors rounded-full font-body-md text-body-md active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">chat</span> Message Odyssey
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant relative w-full mt-auto">
+<div class="flex flex-col gap-lg px-lg py-xl max-w-max_content_width mx-auto text-center">
+<div class="mb-8">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Odyssey</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-md mx-auto">Because nobody should wait 7 years for an answer.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-md mx-auto">Built by people who think medical reports shouldn't need a medical degree to read.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-6 mb-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-primary" href="privacy.html" target="_blank">Privacy policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-primary" href="terms.html" target="_blank">Terms of service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-primary" href="safety.html" target="_blank">Safety disclaimer</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-primary" href="contact.html" target="_blank">Contact support</a>
+</nav>
+<div class="flex flex-col gap-2 pt-8 border-t border-outline-variant/30 text-outline">
+<p class="font-body-md text-body-md">Odyssey does not store your medical data after analysis.</p>
+<p class="font-body-md text-body-md">© 2024 Odyssey <span class="text-xs ml-2">v1.0.2</span></p>
+<p class="font-body-md text-body-md">Built with love in India</p>
+</div>
+</div>
+</footer>
+</body></html>

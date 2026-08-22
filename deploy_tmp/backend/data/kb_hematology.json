@@ -1,0 +1,602 @@
+{
+  "Sickle Cell Disease HbSS": {
+    "orpha_code": "232",
+    "description": "Severe form of sickle cell disease characterized by chronic hemolytic anemia and vaso-occlusive crises.",
+    "hpo_terms": ["HP:0001903", "HP:0001744", "HP:0002653"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH", "ldh": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Sickle Cell Disease HbSC": {
+    "orpha_code": "251370",
+    "description": "A milder form of sickle cell disease than HbSS, but with risk of retinopathy and osteonecrosis.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH"}
+  },
+  "Sickle Cell Beta-Thalassemia": {
+    "orpha_code": "251365",
+    "description": "A sickle cell disease variant that ranges in severity based on beta-globin production.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "LOW", "reticulocyte": "HIGH"}
+  },
+  "Beta-Thalassemia Major": {
+    "orpha_code": "848",
+    "description": "Severe transfusion-dependent anemia due to absent beta-globin synthesis.",
+    "hpo_terms": ["HP:0001903", "HP:0001744", "HP:0002240"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "LOW", "ferritin": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Beta-Thalassemia Intermedia": {
+    "orpha_code": "231214",
+    "description": "Moderate anemia that does not require regular transfusions.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "LOW", "ferritin": "HIGH"}
+  },
+  "Alpha-Thalassemia HbH Disease": {
+    "orpha_code": "846",
+    "description": "Moderate to severe microcytic anemia due to deletion of three alpha-globin genes.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "LOW", "reticulocyte": "HIGH"}
+  },
+  "Hereditary Spherocytosis": {
+    "orpha_code": "822",
+    "description": "Hemolytic anemia due to red blood cell membrane defects causing spherical shape.",
+    "hpo_terms": ["HP:0001903", "HP:0001744", "HP:0000952"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH", "ldh": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Hereditary Elliptocytosis": {
+    "orpha_code": "288",
+    "description": "Disorder characterized by elliptical shaped red blood cells and variable hemolysis.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH"}
+  },
+  "Hereditary Stomatocytosis": {
+    "orpha_code": "3202",
+    "description": "Rare hemolytic anemia due to altered red cell membrane permeability to cations.",
+    "hpo_terms": ["HP:0001903"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH", "mcv": "HIGH"}
+  },
+  "Glucose-6-Phosphate Dehydrogenase Deficiency": {
+    "orpha_code": "362",
+    "description": "Episodic hemolytic anemia triggered by oxidative stress.",
+    "hpo_terms": ["HP:0001903", "HP:0000952"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH", "ldh": "HIGH", "haptoglobin": "LOW"}
+  },
+  "Pyruvate Kinase Deficiency": {
+    "orpha_code": "766",
+    "description": "Chronic non-spherocytic hemolytic anemia due to metabolic enzyme defect.",
+    "hpo_terms": ["HP:0001903", "HP:0001744", "HP:0000952"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "HIGH", "ldh": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Diamond-Blackfan Anemia": {
+    "orpha_code": "124",
+    "description": "Congenital pure red cell aplasia with physical abnormalities.",
+    "hpo_terms": ["HP:0001903", "HP:0004322"],
+    "marker_patterns": {"hemoglobin": "LOW", "reticulocyte": "LOW", "mcv": "HIGH"}
+  },
+  "Fanconi Anemia": {
+    "orpha_code": "84",
+    "description": "Inherited bone marrow failure syndrome with physical anomalies and cancer predisposition.",
+    "hpo_terms": ["HP:0001903", "HP:0001873", "HP:0001882"],
+    "marker_patterns": {"hemoglobin": "LOW", "platelet": "LOW", "wbc": "LOW", "mcv": "HIGH"}
+  },
+  "Congenital Dyserythropoietic Anemia Type I": {
+    "orpha_code": "98869",
+    "description": "Rare anemia with macrocytosis and distinct bone marrow morphology.",
+    "hpo_terms": ["HP:0001903", "HP:0002240"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "HIGH", "reticulocyte": "LOW"}
+  },
+  "Congenital Dyserythropoietic Anemia Type II": {
+    "orpha_code": "98873",
+    "description": "Most common CDA, presenting as normocytic hemolytic anemia.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "bilirubin_total": "HIGH", "ferritin": "HIGH"}
+  },
+  "Congenital Dyserythropoietic Anemia Type III": {
+    "orpha_code": "98870",
+    "description": "Extremely rare CDA with giant multinucleated erythroblasts.",
+    "hpo_terms": ["HP:0001903"],
+    "marker_patterns": {"hemoglobin": "LOW", "ldh": "HIGH"}
+  },
+  "Paroxysmal Nocturnal Hemoglobinuria": {
+    "orpha_code": "447",
+    "description": "Acquired clonal stem cell disorder with complement-mediated hemolysis.",
+    "hpo_terms": ["HP:0001903", "HP:0001873"],
+    "marker_patterns": {"hemoglobin": "LOW", "ldh": "HIGH", "haptoglobin": "LOW"}
+  },
+  "Hereditary Sideroblastic Anemia": {
+    "orpha_code": "75564",
+    "description": "Microcytic anemia characterized by ring sideroblasts in the bone marrow.",
+    "hpo_terms": ["HP:0001903", "HP:0001744"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "LOW", "ferritin": "HIGH", "iron": "HIGH"}
+  },
+  "Congenital Pernicious Anemia": {
+    "orpha_code": "2130",
+    "description": "Megaloblastic anemia due to absent intrinsic factor.",
+    "hpo_terms": ["HP:0001903", "HP:0001882"],
+    "marker_patterns": {"hemoglobin": "LOW", "mcv": "HIGH", "vitamin_b12": "LOW"}
+  },
+  "Severe Congenital Neutropenia Kostmann": {
+    "orpha_code": "486",
+    "description": "Profound neutropenia increasing susceptibility to severe infections.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"wbc": "LOW"}
+  },
+  "Cyclic Neutropenia": {
+    "orpha_code": "2686",
+    "description": "Regular, periodic drops in neutrophil count causing recurrent infections.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"wbc": "LOW"}
+  },
+  "Chronic Granulomatous Disease": {
+    "orpha_code": "379",
+    "description": "Phagocyte defect causing susceptibility to bacterial and fungal infections.",
+    "hpo_terms": ["HP:0002240", "HP:0001744"],
+    "marker_patterns": {"wbc": "HIGH", "crp": "HIGH", "esr": "HIGH"}
+  },
+  "Leukocyte Adhesion Deficiency Type I": {
+    "orpha_code": "2968",
+    "description": "Immune defect leading to recurrent bacterial infections and impaired wound healing.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"wbc": "HIGH"}
+  },
+  "Chediak-Higashi Syndrome": {
+    "orpha_code": "167",
+    "description": "Rare immune deficiency with partial albinism and giant granules in leukocytes.",
+    "hpo_terms": ["HP:0001882", "HP:0001873"],
+    "marker_patterns": {"wbc": "LOW", "platelet": "LOW"}
+  },
+  "Shwachman-Diamond Syndrome": {
+    "orpha_code": "811",
+    "description": "Bone marrow failure with exocrine pancreatic dysfunction.",
+    "hpo_terms": ["HP:0001882", "HP:0004322"],
+    "marker_patterns": {"wbc": "LOW", "hemoglobin": "LOW", "platelet": "LOW"}
+  },
+  "Immune Thrombocytopenia Primary": {
+    "orpha_code": "3002",
+    "description": "Autoimmune destruction of platelets causing bleeding tendency.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Thrombotic Thrombocytopenic Purpura Congenital": {
+    "orpha_code": "54057",
+    "description": "Inherited ADAMTS13 deficiency causing microangiopathic hemolytic anemia.",
+    "hpo_terms": ["HP:0001873", "HP:0001903"],
+    "marker_patterns": {"platelet": "LOW", "hemoglobin": "LOW", "ldh": "HIGH"}
+  },
+  "Thrombotic Thrombocytopenic Purpura Acquired": {
+    "orpha_code": "93585",
+    "description": "Autoimmune ADAMTS13 deficiency leading to widespread microthrombi.",
+    "hpo_terms": ["HP:0001873", "HP:0001903"],
+    "marker_patterns": {"platelet": "LOW", "hemoglobin": "LOW", "ldh": "HIGH", "haptoglobin": "LOW"}
+  },
+  "Hemolytic Uremic Syndrome Atypical": {
+    "orpha_code": "2134",
+    "description": "Complement dysregulation causing TMA and acute kidney injury.",
+    "hpo_terms": ["HP:0001873", "HP:0001903", "HP:0000083"],
+    "marker_patterns": {"platelet": "LOW", "hemoglobin": "LOW", "creatinine": "HIGH", "ldh": "HIGH"}
+  },
+  "Bernard-Soulier Syndrome": {
+    "orpha_code": "868",
+    "description": "Giant platelet disorder with absent or defective glycoprotein Ib-IX-V complex.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Glanzmann Thrombasthenia": {
+    "orpha_code": "849",
+    "description": "Platelet function defect with missing or defective GPIIb/IIIa.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Wiskott-Aldrich Syndrome": {
+    "orpha_code": "906",
+    "description": "X-linked disorder with microthrombocytopenia, eczema, and immunodeficiency.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Hermansky-Pudlak Syndrome": {
+    "orpha_code": "79430",
+    "description": "Albinism and bleeding diathesis due to platelet dense granule defect.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Gray Platelet Syndrome": {
+    "orpha_code": "721",
+    "description": "Alpha-granule deficiency causing large, pale platelets and myelofibrosis.",
+    "hpo_terms": ["HP:0001873", "HP:0001744"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "May-Hegglin Anomaly": {
+    "orpha_code": "2808",
+    "description": "Macrothrombocytopenia and leukocyte inclusions.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"platelet": "LOW"}
+  },
+  "Hemophilia A": {
+    "orpha_code": "98878",
+    "description": "X-linked bleeding disorder due to Factor VIII deficiency.",
+    "hpo_terms": ["HP:0002653"],
+    "marker_patterns": {"pt": "LOW"}
+  },
+  "Hemophilia B": {
+    "orpha_code": "98879",
+    "description": "X-linked bleeding disorder due to Factor IX deficiency.",
+    "hpo_terms": ["HP:0002653"],
+    "marker_patterns": {}
+  },
+  "Von Willebrand Disease Type 1": {
+    "orpha_code": "166078",
+    "description": "Quantitative deficiency of von Willebrand factor.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Von Willebrand Disease Type 2": {
+    "orpha_code": "166081",
+    "description": "Qualitative defect in von Willebrand factor.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Von Willebrand Disease Type 3": {
+    "orpha_code": "166096",
+    "description": "Virtually complete absence of von Willebrand factor.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Factor V Leiden Thrombophilia": {
+    "orpha_code": "326",
+    "description": "Inherited hypercoagulability due to mutated Factor V.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Protein C Deficiency": {
+    "orpha_code": "745",
+    "description": "Increased risk of venous thrombosis due to lack of anticoagulant Protein C.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Protein S Deficiency": {
+    "orpha_code": "743",
+    "description": "Increased thrombosis risk from deficient cofactor Protein S.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Antithrombin III Deficiency": {
+    "orpha_code": "82",
+    "description": "Thrombophilia caused by lack of natural anticoagulant antithrombin.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Factor VII Deficiency": {
+    "orpha_code": "327",
+    "description": "Rare bleeding disorder affecting the extrinsic coagulation pathway.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"pt": "HIGH"}
+  },
+  "Factor X Deficiency": {
+    "orpha_code": "328",
+    "description": "Bleeding disorder caused by deficiency of Stuart-Prower factor.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"pt": "HIGH", "inr": "HIGH"}
+  },
+  "Factor XI Deficiency": {
+    "orpha_code": "329",
+    "description": "Hemophilia C causing mild to moderate bleeding tendencies.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Factor XIII Deficiency": {
+    "orpha_code": "330",
+    "description": "Fibrin stabilizing factor deficiency causing delayed bleeding.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {}
+  },
+  "Afibrinogenemia": {
+    "orpha_code": "98880",
+    "description": "Complete absence of fibrinogen causing severe bleeding.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"fibrinogen": "LOW", "pt": "HIGH", "inr": "HIGH"}
+  },
+  "Dysfibrinogenemia": {
+    "orpha_code": "98881",
+    "description": "Structurally abnormal fibrinogen leading to bleeding or thrombosis.",
+    "hpo_terms": ["HP:0001873"],
+    "marker_patterns": {"fibrinogen": "LOW"}
+  },
+  "Aplastic Anemia Inherited": {
+    "orpha_code": "68385",
+    "description": "Pancytopenia resulting from bone marrow hypoplasia.",
+    "hpo_terms": ["HP:0001903", "HP:0001873", "HP:0001882"],
+    "marker_patterns": {"hemoglobin": "LOW", "platelet": "LOW", "wbc": "LOW", "reticulocyte": "LOW"}
+  },
+  "Myelodysplastic Syndrome Hereditary": {
+    "orpha_code": "52688",
+    "description": "Group of inherited disorders featuring ineffective hematopoiesis and risk of AML.",
+    "hpo_terms": ["HP:0001903", "HP:0001873", "HP:0001882"],
+    "marker_patterns": {"hemoglobin": "LOW", "platelet": "LOW", "wbc": "LOW"}
+  },
+  "Dyskeratosis Congenita": {
+    "orpha_code": "1775",
+    "description": "Telomere biology disorder causing bone marrow failure and mucocutaneous triad.",
+    "hpo_terms": ["HP:0001903", "HP:0001873", "HP:0001882"],
+    "marker_patterns": {"hemoglobin": "LOW", "platelet": "LOW", "wbc": "LOW", "mcv": "HIGH"}
+  },
+  "Severe Combined Immunodeficiency X-linked": {
+    "orpha_code": "276",
+    "description": "Profound immunodeficiency with absent T and NK cells.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"wbc": "LOW", "globulin": "LOW"}
+  },
+  "SCID Adenosine Deaminase Deficiency": {
+    "orpha_code": "277",
+    "description": "Metabolic SCID affecting all lymphocyte lineages.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"wbc": "LOW", "globulin": "LOW"}
+  },
+  "Common Variable Immunodeficiency": {
+    "orpha_code": "1572",
+    "description": "Primary immunodeficiency with low immunoglobulins and impaired antibody response.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"globulin": "LOW"}
+  },
+  "X-linked Agammaglobulinemia Bruton": {
+    "orpha_code": "47",
+    "description": "Arrest in B cell development leading to absence of antibodies.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"globulin": "LOW"}
+  },
+  "Hyper-IgM Syndrome": {
+    "orpha_code": "183",
+    "description": "Defective class switch recombination causing low IgG/IgA with normal/high IgM.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"globulin": "LOW"}
+  },
+  "Hyper-IgE Syndrome STAT3": {
+    "orpha_code": "2314",
+    "description": "Multisystem immunodeficiency with eczema, recurrent infections, and elevated IgE.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"ige": "HIGH"}
+  },
+  "DiGeorge Syndrome": {
+    "orpha_code": "567",
+    "description": "Microdeletion 22q11.2 causing thymic hypoplasia and hypocalcemia.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"calcium": "LOW"}
+  },
+  "Ataxia Telangiectasia": {
+    "orpha_code": "100",
+    "description": "DNA repair defect leading to neurodegeneration, immunodeficiency, and cancer.",
+    "hpo_terms": ["HP:0001251", "HP:0001882"],
+    "marker_patterns": {"alpha_fetoprotein": "HIGH"}
+  },
+  "Selective IgA Deficiency": {
+    "orpha_code": "869",
+    "description": "Most common primary immunodeficiency; absent IgA with normal IgG and IgM.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {}
+  },
+  "Complement C2 Deficiency": {
+    "orpha_code": "279",
+    "description": "Classic pathway defect increasing risk of bacterial infections and autoimmunity.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {}
+  },
+  "Complement C3 Deficiency": {
+    "orpha_code": "280",
+    "description": "Severe complement defect causing life-threatening infections.",
+    "hpo_terms": ["HP:0001882"],
+    "marker_patterns": {"complement_c3": "LOW"}
+  },
+  "Hereditary Angioedema Type I": {
+    "orpha_code": "91378",
+    "description": "Quantitative deficiency of C1 inhibitor causing recurrent edema.",
+    "hpo_terms": ["HP:0000969"],
+    "marker_patterns": {"complement_c4": "LOW"}
+  },
+  "Hereditary Angioedema Type II": {
+    "orpha_code": "91379",
+    "description": "Dysfunctional C1 inhibitor leading to episodes of severe swelling.",
+    "hpo_terms": ["HP:0000969"],
+    "marker_patterns": {"complement_c4": "LOW"}
+  },
+  "IPEX Syndrome": {
+    "orpha_code": "37042",
+    "description": "FOXP3 mutation causing immune dysregulation, polyendocrinopathy, and enteropathy.",
+    "hpo_terms": ["HP:0001882", "HP:0001824"],
+    "marker_patterns": {"ige": "HIGH"}
+  },
+  "Autoimmune Lymphoproliferative Syndrome": {
+    "orpha_code": "3261",
+    "description": "FAS pathway defect causing nonmalignant lymphoproliferation and cytopenias.",
+    "hpo_terms": ["HP:0001744", "HP:0002240"],
+    "marker_patterns": {"hemoglobin": "LOW", "platelet": "LOW", "wbc": "LOW"}
+  },
+  "Familial HLH": {
+    "orpha_code": "540",
+    "description": "Hyperinflammatory syndrome with uncontrolled macrophage and T-cell activation.",
+    "hpo_terms": ["HP:0001744", "HP:0002240", "HP:0001250"],
+    "marker_patterns": {"ferritin": "HIGH", "fibrinogen": "LOW", "triglycerides": "HIGH", "platelet": "LOW"}
+  },
+  "X-linked Lymphoproliferative Disease": {
+    "orpha_code": "2442",
+    "description": "Inability to control EBV infection leading to fatal mononucleosis or lymphoma.",
+    "hpo_terms": ["HP:0001744", "HP:0002240"],
+    "marker_patterns": {"globulin": "LOW"}
+  },
+  "Familial Mediterranean Fever": {
+    "orpha_code": "342",
+    "description": "Recurrent episodes of fever and serositis caused by MEFV mutations.",
+    "hpo_terms": ["HP:0001541", "HP:0002653"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "TNF Receptor-Associated Periodic Syndrome": {
+    "orpha_code": "32960",
+    "description": "Prolonged febrile episodes with periorbital edema and severe myalgia.",
+    "hpo_terms": ["HP:0000969"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "Hyperimmunoglobulinemia D Syndrome": {
+    "orpha_code": "343",
+    "description": "Mevalonate kinase deficiency causing recurrent fever and lymphadenopathy.",
+    "hpo_terms": ["HP:0001541"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH", "ige": "HIGH"}
+  },
+  "Cryopyrin-Associated Periodic Syndrome CAPS": {
+    "orpha_code": "208650",
+    "description": "Spectrum of autoinflammatory diseases involving overactive NLRP3 inflammasome.",
+    "hpo_terms": ["HP:0001541"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "Muckle-Wells Syndrome": {
+    "orpha_code": "575",
+    "description": "Intermediate CAPS with deafness and amyloidosis risk.",
+    "hpo_terms": ["HP:0000365"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "Familial Cold Autoinflammatory Syndrome": {
+    "orpha_code": "47045",
+    "description": "Mildest CAPS; cold-induced urticaria, fever, and arthralgia.",
+    "hpo_terms": ["HP:0002653"],
+    "marker_patterns": {"crp": "HIGH", "wbc": "HIGH"}
+  },
+  "CINCA/NOMID": {
+    "orpha_code": "1451",
+    "description": "Most severe CAPS with chronic meningitis and arthropathy.",
+    "hpo_terms": ["HP:0001250", "HP:0001263"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH", "wbc": "HIGH"}
+  },
+  "Blau Syndrome": {
+    "orpha_code": "90340",
+    "description": "Familial granulomatous arthritis, uveitis, and dermatitis.",
+    "hpo_terms": ["HP:0000505", "HP:0002653"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "PAPA Syndrome": {
+    "orpha_code": "69126",
+    "description": "Pyogenic arthritis, pyoderma gangrenosum, and acne.",
+    "hpo_terms": ["HP:0002653"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "Behcet Disease": {
+    "orpha_code": "117",
+    "description": "Variable vasculitis causing recurrent oral/genital ulcers and uveitis.",
+    "hpo_terms": ["HP:0000505"],
+    "marker_patterns": {"crp": "HIGH", "esr": "HIGH"}
+  },
+  "Alpha-1 Antitrypsin Deficiency": {
+    "orpha_code": "60",
+    "description": "Protein misfolding disorder causing liver disease and early-onset emphysema.",
+    "hpo_terms": ["HP:0002240", "HP:0001394", "HP:0002094"],
+    "marker_patterns": {"alt": "HIGH", "ast": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Progressive Familial Intrahepatic Cholestasis Type 1 Byler": {
+    "orpha_code": "79306",
+    "description": "FIC1 defect causing severe cholestasis with normal GGT.",
+    "hpo_terms": ["HP:0002240", "HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH", "alt": "HIGH"}
+  },
+  "Progressive Familial Intrahepatic Cholestasis Type 2": {
+    "orpha_code": "79303",
+    "description": "BSEP defect leading to severe intrahepatic cholestasis and hepatocellular carcinoma risk.",
+    "hpo_terms": ["HP:0002240", "HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH", "alt": "HIGH"}
+  },
+  "Progressive Familial Intrahepatic Cholestasis Type 3": {
+    "orpha_code": "79305",
+    "description": "MDR3 defect causing cholestasis with elevated GGT.",
+    "hpo_terms": ["HP:0002240", "HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH", "ggt": "HIGH", "alkaline_phosphatase": "HIGH"}
+  },
+  "Alagille Syndrome": {
+    "orpha_code": "52",
+    "description": "Multisystem disorder with bile duct paucity and cardiac/skeletal defects.",
+    "hpo_terms": ["HP:0002240", "HP:0000952", "HP:0001638"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH", "ggt": "HIGH", "alkaline_phosphatase": "HIGH"}
+  },
+  "Biliary Atresia": {
+    "orpha_code": "30391",
+    "description": "Destructive inflammatory process of intra/extrahepatic bile ducts in infants.",
+    "hpo_terms": ["HP:0002240", "HP:0000952", "HP:0001394"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH", "ggt": "HIGH", "alkaline_phosphatase": "HIGH"}
+  },
+  "Autoimmune Hepatitis Type 1": {
+    "orpha_code": "2137",
+    "description": "Immune-mediated liver injury characterized by ANA or SMA antibodies.",
+    "hpo_terms": ["HP:0002240", "HP:0001394"],
+    "marker_patterns": {"alt": "HIGH", "ast": "HIGH", "globulin": "HIGH", "ana": "HIGH"}
+  },
+  "Autoimmune Hepatitis Type 2": {
+    "orpha_code": "2137",
+    "description": "Severe, early-onset immune-mediated liver injury with anti-LKM1 antibodies.",
+    "hpo_terms": ["HP:0002240", "HP:0001394"],
+    "marker_patterns": {"alt": "HIGH", "ast": "HIGH", "globulin": "HIGH"}
+  },
+  "Primary Biliary Cholangitis": {
+    "orpha_code": "186",
+    "description": "Autoimmune destruction of small intrahepatic bile ducts causing cholestasis.",
+    "hpo_terms": ["HP:0002240", "HP:0001394", "HP:0000952"],
+    "marker_patterns": {"alkaline_phosphatase": "HIGH", "ggt": "HIGH", "bilirubin_total": "HIGH", "ast": "HIGH"}
+  },
+  "Primary Sclerosing Cholangitis": {
+    "orpha_code": "171",
+    "description": "Chronic inflammation and fibrosis of intra/extrahepatic bile ducts.",
+    "hpo_terms": ["HP:0002240", "HP:0001394", "HP:0000952"],
+    "marker_patterns": {"alkaline_phosphatase": "HIGH", "ggt": "HIGH", "bilirubin_total": "HIGH", "alt": "HIGH"}
+  },
+  "Hereditary Hemorrhagic Telangiectasia Osler": {
+    "orpha_code": "774",
+    "description": "Vascular dysplasia leading to telangiectasias and arteriovenous malformations.",
+    "hpo_terms": ["HP:0001903", "HP:0002240"],
+    "marker_patterns": {"hemoglobin": "LOW"}
+  },
+  "Budd-Chiari Syndrome": {
+    "orpha_code": "131",
+    "description": "Hepatic vein outflow obstruction resulting in hepatomegaly and ascites.",
+    "hpo_terms": ["HP:0002240", "HP:0001541"],
+    "marker_patterns": {"alt": "HIGH", "ast": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Crigler-Najjar Syndrome Type I": {
+    "orpha_code": "79234",
+    "description": "Severe unconjugated hyperbilirubinemia due to absent UGT1A1 activity.",
+    "hpo_terms": ["HP:0000952", "HP:0001250"],
+    "marker_patterns": {"bilirubin_total": "HIGH"}
+  },
+  "Crigler-Najjar Syndrome Type II": {
+    "orpha_code": "79235",
+    "description": "Milder unconjugated hyperbilirubinemia with partial UGT1A1 activity.",
+    "hpo_terms": ["HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH"}
+  },
+  "Gilbert Syndrome": {
+    "orpha_code": "575",
+    "description": "Benign, mild, intermittent unconjugated hyperbilirubinemia.",
+    "hpo_terms": ["HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH"}
+  },
+  "Dubin-Johnson Syndrome": {
+    "orpha_code": "234",
+    "description": "Benign conjugated hyperbilirubinemia with dark hepatic pigmentation.",
+    "hpo_terms": ["HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH"}
+  },
+  "Rotor Syndrome": {
+    "orpha_code": "3111",
+    "description": "Benign conjugated hyperbilirubinemia without hepatic pigmentation.",
+    "hpo_terms": ["HP:0000952"],
+    "marker_patterns": {"bilirubin_total": "HIGH", "bilirubin_direct": "HIGH"}
+  },
+  "Caroli Disease": {
+    "orpha_code": "53035",
+    "description": "Congenital dilatation of intrahepatic bile ducts.",
+    "hpo_terms": ["HP:0002240", "HP:0000952"],
+    "marker_patterns": {"alkaline_phosphatase": "HIGH", "bilirubin_total": "HIGH"}
+  },
+  "Congenital Hepatic Fibrosis": {
+    "orpha_code": "2032",
+    "description": "Developmental disorder of the portal tracts causing portal hypertension.",
+    "hpo_terms": ["HP:0002240", "HP:0001394", "HP:0001744"],
+    "marker_patterns": {"platelet": "LOW", "wbc": "LOW"}
+  },
+  "Polycystic Liver Disease": {
+    "orpha_code": "2924",
+    "description": "Development of multiple cysts in the liver, often asymptomatic.",
+    "hpo_terms": ["HP:0002240"],
+    "marker_patterns": {"alkaline_phosphatase": "HIGH", "ggt": "HIGH"}
+  }
+}

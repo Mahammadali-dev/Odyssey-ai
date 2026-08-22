@@ -1,0 +1,980 @@
+{
+  "Ehlers-Danlos Syndrome Classical": {
+    "orpha_code": "287",
+    "description": "A connective tissue disorder characterized by skin hyperextensibility and joint hypermobility.",
+    "hpo_terms": [
+      "HP:0000974",
+      "HP:0001382"
+    ],
+    "marker_patterns": {}
+  },
+  "Ehlers-Danlos Syndrome Hypermobile": {
+    "orpha_code": "285",
+    "description": "Characterized by generalized joint hypermobility and mild skin involvement.",
+    "hpo_terms": [
+      "HP:0001382",
+      "HP:0000974"
+    ],
+    "marker_patterns": {}
+  },
+  "Ehlers-Danlos Syndrome Vascular": {
+    "orpha_code": "286",
+    "description": "Severe EDS type with risk of arterial or organ rupture.",
+    "hpo_terms": [
+      "HP:0002617",
+      "HP:0001083"
+    ],
+    "marker_patterns": {}
+  },
+  "Ehlers-Danlos Syndrome Kyphoscoliotic": {
+    "orpha_code": "1900",
+    "description": "EDS type with severe hypotonia and early-onset kyphoscoliosis.",
+    "hpo_terms": [
+      "HP:0002751",
+      "HP:0001252"
+    ],
+    "marker_patterns": {}
+  },
+  "Marfan Syndrome": {
+    "orpha_code": "558",
+    "description": "Disorder of connective tissue with skeletal, ocular, and cardiovascular manifestations.",
+    "hpo_terms": [
+      "HP:0001083",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Loeys-Dietz Syndrome": {
+    "orpha_code": "60030",
+    "description": "Autosomal dominant aortic aneurysm syndrome.",
+    "hpo_terms": [
+      "HP:0002617",
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Stickler Syndrome Type 1": {
+    "orpha_code": "828",
+    "description": "Connective tissue disorder with ocular, skeletal, and auditory findings.",
+    "hpo_terms": [
+      "HP:0000365",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteogenesis Imperfecta Type I": {
+    "orpha_code": "216796",
+    "description": "Mildest and most common form of brittle bone disease.",
+    "hpo_terms": [
+      "HP:0002659",
+      "HP:0000365"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteogenesis Imperfecta Type II": {
+    "orpha_code": "216804",
+    "description": "Perinatally lethal form of osteogenesis imperfecta.",
+    "hpo_terms": [
+      "HP:0002659",
+      "HP:0002804"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteogenesis Imperfecta Type III": {
+    "orpha_code": "216812",
+    "description": "Progressively deforming osteogenesis imperfecta.",
+    "hpo_terms": [
+      "HP:0002659",
+      "HP:0004322"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteogenesis Imperfecta Type IV": {
+    "orpha_code": "216820",
+    "description": "Moderate form of osteogenesis imperfecta.",
+    "hpo_terms": [
+      "HP:0002659"
+    ],
+    "marker_patterns": {}
+  },
+  "Cutis Laxa": {
+    "orpha_code": "209",
+    "description": "Characterized by loose, sagging, and inelastic skin.",
+    "hpo_terms": [
+      "HP:0000973"
+    ],
+    "marker_patterns": {}
+  },
+  "Pseudoxanthoma Elasticum": {
+    "orpha_code": "758",
+    "description": "Ectopic mineralization of connective tissues.",
+    "hpo_terms": [
+      "HP:0001009",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Fibrodysplasia Ossificans Progressiva": {
+    "orpha_code": "337",
+    "description": "Heterotopic ossification of muscle and connective tissue.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Achondroplasia": {
+    "orpha_code": "15",
+    "description": "Most common form of short-limb dwarfism.",
+    "hpo_terms": [
+      "HP:0004322",
+      "HP:0000252"
+    ],
+    "marker_patterns": {}
+  },
+  "Hypochondroplasia": {
+    "orpha_code": "429",
+    "description": "Skeletal dysplasia similar to but milder than achondroplasia.",
+    "hpo_terms": [
+      "HP:0004322"
+    ],
+    "marker_patterns": {}
+  },
+  "Thanatophoric Dysplasia": {
+    "orpha_code": "2655",
+    "description": "Lethal short-limb skeletal dysplasia.",
+    "hpo_terms": [
+      "HP:0004322",
+      "HP:0002804"
+    ],
+    "marker_patterns": {}
+  },
+  "Spondyloepiphyseal Dysplasia Congenita": {
+    "orpha_code": "94068",
+    "description": "Short-trunk dwarfism with skeletal and ocular involvement.",
+    "hpo_terms": [
+      "HP:0004322",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Multiple Epiphyseal Dysplasia": {
+    "orpha_code": "251",
+    "description": "Dysplasia of the epiphyses of the long bones.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Diastrophic Dysplasia": {
+    "orpha_code": "628",
+    "description": "Skeletal dysplasia with limb shortening and clubfoot.",
+    "hpo_terms": [
+      "HP:0004322",
+      "HP:0001762"
+    ],
+    "marker_patterns": {}
+  },
+  "Cleidocranial Dysplasia": {
+    "orpha_code": "1452",
+    "description": "Bone disorder affecting the skull and collarbones.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteopetrosis Autosomal Recessive": {
+    "orpha_code": "667",
+    "description": "Severe, infantile form of marble bone disease.",
+    "hpo_terms": [
+      "HP:0002650",
+      "HP:0001903"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteopetrosis Autosomal Dominant": {
+    "orpha_code": "53",
+    "description": "Milder adult form of osteopetrosis.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Pycnodysostosis": {
+    "orpha_code": "763",
+    "description": "Lysosomal storage disease causing osteosclerosis.",
+    "hpo_terms": [
+      "HP:0002650",
+      "HP:0004322"
+    ],
+    "marker_patterns": {}
+  },
+  "Fibrous Dysplasia McCune-Albright": {
+    "orpha_code": "562",
+    "description": "Replacement of bone with fibrous tissue.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Hereditary Multiple Exostoses": {
+    "orpha_code": "321",
+    "description": "Multiple benign bone tumors.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Melorheostosis": {
+    "orpha_code": "2485",
+    "description": "Flowing hyperostosis of the cortex of tubular bones.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Osteopoikilosis": {
+    "orpha_code": "2796",
+    "description": "Multiple bone islands.",
+    "hpo_terms": [
+      "HP:0002650"
+    ],
+    "marker_patterns": {}
+  },
+  "Camurati-Engelmann Disease": {
+    "orpha_code": "1328",
+    "description": "Progressive diaphyseal dysplasia.",
+    "hpo_terms": [
+      "HP:0002650",
+      "HP:0003198"
+    ],
+    "marker_patterns": {}
+  },
+  "Craniometaphyseal Dysplasia": {
+    "orpha_code": "1522",
+    "description": "Hyperostosis of craniofacial bones and flaring of metaphyses.",
+    "hpo_terms": [
+      "HP:0002650",
+      "HP:0000365"
+    ],
+    "marker_patterns": {}
+  },
+  "Autosomal Dominant Polycystic Kidney Disease PKD1": {
+    "orpha_code": "730",
+    "description": "Most common form of ADPKD.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0000107"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Autosomal Dominant Polycystic Kidney Disease PKD2": {
+    "orpha_code": "730",
+    "description": "Milder form of ADPKD compared to PKD1.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0000107"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Autosomal Recessive Polycystic Kidney Disease": {
+    "orpha_code": "731",
+    "description": "Infantile polycystic kidney disease.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0002240"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Alport Syndrome X-linked": {
+    "orpha_code": "88917",
+    "description": "Progressive nephropathy, deafness, and ocular anomalies.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0000365",
+      "HP:0000505"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Alport Syndrome Autosomal Recessive": {
+    "orpha_code": "88919",
+    "description": "Autosomal recessive form of Alport syndrome.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0000365"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Thin Basement Membrane Nephropathy": {
+    "orpha_code": "88918",
+    "description": "Benign familial hematuria.",
+    "hpo_terms": [
+      "HP:0000790"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH"
+    }
+  },
+  "Fabry Nephropathy": {
+    "orpha_code": "324",
+    "description": "Renal manifestations of Fabry disease.",
+    "hpo_terms": [
+      "HP:0000083",
+      "HP:0000100"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "albumin": "LOW",
+      "total_protein": "LOW"
+    }
+  },
+  "Nephronophthisis": {
+    "orpha_code": "655",
+    "description": "Ciliopathy causing chronic tubulointerstitial nephritis.",
+    "hpo_terms": [
+      "HP:0000083"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Medullary Cystic Kidney Disease": {
+    "orpha_code": "1847",
+    "description": "Autosomal dominant tubulointerstitial kidney disease.",
+    "hpo_terms": [
+      "HP:0000083"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "potassium": "HIGH",
+      "sodium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "HIGH"
+    }
+  },
+  "Renal Tubular Acidosis Type 1 Distal": {
+    "orpha_code": "18",
+    "description": "Impaired acid secretion in the distal tubule.",
+    "hpo_terms": [
+      "HP:0001942"
+    ],
+    "marker_patterns": {
+      "potassium": "LOW",
+      "calcium": "HIGH",
+      "sodium": "LOW"
+    }
+  },
+  "Renal Tubular Acidosis Type 2 Proximal": {
+    "orpha_code": "47159",
+    "description": "Impaired bicarbonate reabsorption in the proximal tubule.",
+    "hpo_terms": [
+      "HP:0001942"
+    ],
+    "marker_patterns": {
+      "potassium": "LOW",
+      "sodium": "LOW"
+    }
+  },
+  "Renal Tubular Acidosis Type 4": {
+    "orpha_code": "93609",
+    "description": "Hyperkalemic renal tubular acidosis.",
+    "hpo_terms": [
+      "HP:0001942"
+    ],
+    "marker_patterns": {
+      "potassium": "HIGH",
+      "sodium": "LOW"
+    }
+  },
+  "Fanconi Renotubular Syndrome": {
+    "orpha_code": "3337",
+    "description": "Generalized proximal tubular dysfunction.",
+    "hpo_terms": [
+      "HP:0000120"
+    ],
+    "marker_patterns": {
+      "potassium": "LOW",
+      "calcium": "LOW",
+      "phosphorus": "LOW"
+    }
+  },
+  "Nephrogenic Diabetes Insipidus": {
+    "orpha_code": "223",
+    "description": "Resistance to antidiuretic hormone.",
+    "hpo_terms": [
+      "HP:0000873"
+    ],
+    "marker_patterns": {
+      "sodium": "HIGH"
+    }
+  },
+  "Dent Disease": {
+    "orpha_code": "1652",
+    "description": "X-linked recessive proximal renal tubular disorder.",
+    "hpo_terms": [
+      "HP:0000120"
+    ],
+    "marker_patterns": {
+      "calcium": "HIGH"
+    }
+  },
+  "Lowe Syndrome": {
+    "orpha_code": "534",
+    "description": "Oculocerebrorenal syndrome.",
+    "hpo_terms": [
+      "HP:0000120",
+      "HP:0000505",
+      "HP:0001249"
+    ],
+    "marker_patterns": {
+      "calcium": "LOW"
+    }
+  },
+  "Congenital Nephrotic Syndrome Finnish Type": {
+    "orpha_code": "839",
+    "description": "Severe proteinuria presenting in utero or at birth.",
+    "hpo_terms": [
+      "HP:0000100",
+      "HP:0000969"
+    ],
+    "marker_patterns": {
+      "albumin": "LOW",
+      "total_protein": "LOW"
+    }
+  },
+  "Focal Segmental Glomerulosclerosis Familial": {
+    "orpha_code": "93100",
+    "description": "Genetic form of FSGS.",
+    "hpo_terms": [
+      "HP:0000100"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH",
+      "albumin": "LOW",
+      "total_protein": "LOW"
+    }
+  },
+  "IgA Nephropathy Familial": {
+    "orpha_code": "97556",
+    "description": "Familial form of Berger disease.",
+    "hpo_terms": [
+      "HP:0000790"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH"
+    }
+  },
+  "Membranous Nephropathy Familial": {
+    "orpha_code": "97564",
+    "description": "Rare familial cause of nephrotic syndrome.",
+    "hpo_terms": [
+      "HP:0000100"
+    ],
+    "marker_patterns": {
+      "albumin": "LOW",
+      "total_protein": "LOW"
+    }
+  },
+  "Cystinuria": {
+    "orpha_code": "214",
+    "description": "Defective amino acid transport causing cystine stones.",
+    "hpo_terms": [
+      "HP:0000787"
+    ],
+    "marker_patterns": {}
+  },
+  "Primary Hyperoxaluria Type 1": {
+    "orpha_code": "93598",
+    "description": "AGT deficiency leading to oxalate overproduction.",
+    "hpo_terms": [
+      "HP:0000787",
+      "HP:0000083"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH"
+    }
+  },
+  "Primary Hyperoxaluria Type 2": {
+    "orpha_code": "93599",
+    "description": "GRHPR deficiency leading to oxalate overproduction.",
+    "hpo_terms": [
+      "HP:0000787",
+      "HP:0000083"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH"
+    }
+  },
+  "Primary Hyperoxaluria Type 3": {
+    "orpha_code": "93600",
+    "description": "HOGA1 deficiency leading to oxalate overproduction.",
+    "hpo_terms": [
+      "HP:0000787"
+    ],
+    "marker_patterns": {}
+  },
+  "Nail-Patella Syndrome": {
+    "orpha_code": "2614",
+    "description": "Skeletal, nail, and renal anomalies.",
+    "hpo_terms": [
+      "HP:0001231",
+      "HP:0000083"
+    ],
+    "marker_patterns": {
+      "creatinine": "HIGH",
+      "urea": "HIGH"
+    }
+  },
+  "Epidermolysis Bullosa Simplex": {
+    "orpha_code": "304",
+    "description": "Blistering in the epidermis.",
+    "hpo_terms": [
+      "HP:0008066"
+    ],
+    "marker_patterns": {}
+  },
+  "Epidermolysis Bullosa Junctional": {
+    "orpha_code": "305",
+    "description": "Blistering in the lamina lucida.",
+    "hpo_terms": [
+      "HP:0008066"
+    ],
+    "marker_patterns": {}
+  },
+  "Epidermolysis Bullosa Dystrophic": {
+    "orpha_code": "303",
+    "description": "Blistering below the lamina densa.",
+    "hpo_terms": [
+      "HP:0008066"
+    ],
+    "marker_patterns": {}
+  },
+  "Ichthyosis Vulgaris": {
+    "orpha_code": "312",
+    "description": "Common scaling skin disorder.",
+    "hpo_terms": [
+      "HP:0008064"
+    ],
+    "marker_patterns": {}
+  },
+  "X-linked Ichthyosis": {
+    "orpha_code": "461",
+    "description": "Steroid sulfatase deficiency.",
+    "hpo_terms": [
+      "HP:0008064"
+    ],
+    "marker_patterns": {}
+  },
+  "Lamellar Ichthyosis": {
+    "orpha_code": "313",
+    "description": "Autosomal recessive congenital ichthyosis.",
+    "hpo_terms": [
+      "HP:0008064"
+    ],
+    "marker_patterns": {}
+  },
+  "Harlequin Ichthyosis": {
+    "orpha_code": "457",
+    "description": "Most severe form of autosomal recessive congenital ichthyosis.",
+    "hpo_terms": [
+      "HP:0008064"
+    ],
+    "marker_patterns": {}
+  },
+  "Netherton Syndrome": {
+    "orpha_code": "634",
+    "description": "Ichthyosis, hair shaft defects, and atopy.",
+    "hpo_terms": [
+      "HP:0008064",
+      "HP:0002231"
+    ],
+    "marker_patterns": {
+      "ige": "HIGH"
+    }
+  },
+  "Darier Disease": {
+    "orpha_code": "218",
+    "description": "Keratosis follicularis.",
+    "hpo_terms": [
+      "HP:0008066"
+    ],
+    "marker_patterns": {}
+  },
+  "Hailey-Hailey Disease": {
+    "orpha_code": "2844",
+    "description": "Benign familial pemphigus.",
+    "hpo_terms": [
+      "HP:0008066"
+    ],
+    "marker_patterns": {}
+  },
+  "Xeroderma Pigmentosum": {
+    "orpha_code": "910",
+    "description": "Defective DNA repair leading to extreme UV sensitivity.",
+    "hpo_terms": [
+      "HP:0001072",
+      "HP:0002829"
+    ],
+    "marker_patterns": {}
+  },
+  "Albinism Oculocutaneous Type 1": {
+    "orpha_code": "352731",
+    "description": "Tyrosinase-related oculocutaneous albinism.",
+    "hpo_terms": [
+      "HP:0001022",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Albinism Oculocutaneous Type 2": {
+    "orpha_code": "79432",
+    "description": "OCA2-related oculocutaneous albinism.",
+    "hpo_terms": [
+      "HP:0001022",
+      "HP:0000505"
+    ],
+    "marker_patterns": {}
+  },
+  "Incontinentia Pigmenti": {
+    "orpha_code": "464",
+    "description": "X-linked dominant neurocutaneous syndrome.",
+    "hpo_terms": [
+      "HP:0001000"
+    ],
+    "marker_patterns": {}
+  },
+  "Ectodermal Dysplasia Hypohidrotic": {
+    "orpha_code": "238468",
+    "description": "Defects in hair, teeth, and sweat glands.",
+    "hpo_terms": [
+      "HP:0000966"
+    ],
+    "marker_patterns": {}
+  },
+  "Neurofibromatosis Type 1": {
+    "orpha_code": "636",
+    "description": "Multiple neurofibromas and caf\u00e9-au-lait spots.",
+    "hpo_terms": [
+      "HP:0000957",
+      "HP:0001250"
+    ],
+    "marker_patterns": {}
+  },
+  "Neurofibromatosis Type 2": {
+    "orpha_code": "637",
+    "description": "Bilateral vestibular schwannomas.",
+    "hpo_terms": [
+      "HP:0000365"
+    ],
+    "marker_patterns": {}
+  },
+  "Tuberous Sclerosis Complex": {
+    "orpha_code": "805",
+    "description": "Hamartomas in multiple organ systems.",
+    "hpo_terms": [
+      "HP:0001250",
+      "HP:0001009"
+    ],
+    "marker_patterns": {}
+  },
+  "Gorlin Syndrome": {
+    "orpha_code": "377",
+    "description": "Nevoid basal cell carcinoma syndrome.",
+    "hpo_terms": [
+      "HP:0002671"
+    ],
+    "marker_patterns": {}
+  },
+  "Cowden Syndrome": {
+    "orpha_code": "201",
+    "description": "Multiple hamartoma syndrome.",
+    "hpo_terms": [
+      "HP:0002671",
+      "HP:0002861"
+    ],
+    "marker_patterns": {}
+  },
+  "Hypertrophic Cardiomyopathy Familial": {
+    "orpha_code": "217569",
+    "description": "Thickening of the heart muscle.",
+    "hpo_terms": [
+      "HP:0001639"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH",
+      "ck": "HIGH"
+    }
+  },
+  "Dilated Cardiomyopathy Familial": {
+    "orpha_code": "217604",
+    "description": "Enlarged and weakened heart chambers.",
+    "hpo_terms": [
+      "HP:0001644"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH",
+      "ck": "HIGH"
+    }
+  },
+  "Arrhythmogenic Right Ventricular Cardiomyopathy": {
+    "orpha_code": "247",
+    "description": "Fibrofatty replacement of RV myocardium.",
+    "hpo_terms": [
+      "HP:0011663"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH"
+    }
+  },
+  "Long QT Syndrome Type 1": {
+    "orpha_code": "768",
+    "description": "KCNQ1-related long QT syndrome.",
+    "hpo_terms": [
+      "HP:0001657"
+    ],
+    "marker_patterns": {}
+  },
+  "Long QT Syndrome Type 2": {
+    "orpha_code": "768",
+    "description": "KCNH2-related long QT syndrome.",
+    "hpo_terms": [
+      "HP:0001657"
+    ],
+    "marker_patterns": {}
+  },
+  "Long QT Syndrome Type 3": {
+    "orpha_code": "768",
+    "description": "SCN5A-related long QT syndrome.",
+    "hpo_terms": [
+      "HP:0001657"
+    ],
+    "marker_patterns": {}
+  },
+  "Brugada Syndrome": {
+    "orpha_code": "130",
+    "description": "ECG abnormalities and risk of sudden cardiac death.",
+    "hpo_terms": [
+      "HP:0011675"
+    ],
+    "marker_patterns": {}
+  },
+  "Catecholaminergic Polymorphic VT": {
+    "orpha_code": "3286",
+    "description": "Stress-induced ventricular tachycardia.",
+    "hpo_terms": [
+      "HP:0004308"
+    ],
+    "marker_patterns": {}
+  },
+  "Cardiac Fabry Disease": {
+    "orpha_code": "324",
+    "description": "Cardiac variant of Fabry disease.",
+    "hpo_terms": [
+      "HP:0001639"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH"
+    }
+  },
+  "Left Ventricular Noncompaction": {
+    "orpha_code": "54260",
+    "description": "Spongy appearance of the left ventricular myocardium.",
+    "hpo_terms": [
+      "HP:0011664"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH"
+    }
+  },
+  "Restrictive Cardiomyopathy Familial": {
+    "orpha_code": "75249",
+    "description": "Rigid ventricular walls restricting diastolic filling.",
+    "hpo_terms": [
+      "HP:0001723"
+    ],
+    "marker_patterns": {
+      "troponin": "HIGH",
+      "bnp": "HIGH"
+    }
+  },
+  "Noonan Syndrome": {
+    "orpha_code": "648",
+    "description": "RASopathy with congenital heart defects.",
+    "hpo_terms": [
+      "HP:0001639",
+      "HP:0001627"
+    ],
+    "marker_patterns": {}
+  },
+  "LEOPARD Syndrome": {
+    "orpha_code": "500",
+    "description": "RASopathy with multiple lentigines and HCM.",
+    "hpo_terms": [
+      "HP:0001639",
+      "HP:0000995"
+    ],
+    "marker_patterns": {}
+  },
+  "Williams Syndrome": {
+    "orpha_code": "904",
+    "description": "Microdeletion syndrome with supravalvular aortic stenosis.",
+    "hpo_terms": [
+      "HP:0004382",
+      "HP:0001249"
+    ],
+    "marker_patterns": {
+      "calcium": "HIGH"
+    }
+  },
+  "Holt-Oram Syndrome": {
+    "orpha_code": "392",
+    "description": "Upper limb anomalies and congenital heart defects.",
+    "hpo_terms": [
+      "HP:0001627",
+      "HP:0001155"
+    ],
+    "marker_patterns": {}
+  },
+  "Primary Ciliary Dyskinesia": {
+    "orpha_code": "244",
+    "description": "Defective cilia motility causing recurrent respiratory infections.",
+    "hpo_terms": [
+      "HP:0006538",
+      "HP:0002094"
+    ],
+    "marker_patterns": {}
+  },
+  "Cystic Fibrosis": {
+    "orpha_code": "586",
+    "description": "Defective CFTR leading to thick mucus in lungs and pancreas.",
+    "hpo_terms": [
+      "HP:0006538",
+      "HP:0001738"
+    ],
+    "marker_patterns": {}
+  },
+  "Alpha-1 Antitrypsin Deficiency Pulmonary": {
+    "orpha_code": "60",
+    "description": "AAT deficiency causing early-onset emphysema.",
+    "hpo_terms": [
+      "HP:0006510",
+      "HP:0002094"
+    ],
+    "marker_patterns": {}
+  },
+  "Pulmonary Alveolar Proteinosis": {
+    "orpha_code": "747",
+    "description": "Accumulation of surfactant in alveoli.",
+    "hpo_terms": [
+      "HP:0002094"
+    ],
+    "marker_patterns": {
+      "ldh": "HIGH"
+    }
+  },
+  "Lymphangioleiomyomatosis": {
+    "orpha_code": "538",
+    "description": "Cystic lung destruction in women.",
+    "hpo_terms": [
+      "HP:0006510",
+      "HP:0002094"
+    ],
+    "marker_patterns": {}
+  },
+  "Hereditary Pulmonary Arterial Hypertension": {
+    "orpha_code": "275766",
+    "description": "Genetic form of PAH.",
+    "hpo_terms": [
+      "HP:0002092"
+    ],
+    "marker_patterns": {
+      "bnp": "HIGH"
+    }
+  },
+  "Pulmonary Veno-Occlusive Disease": {
+    "orpha_code": "31837",
+    "description": "Rare form of pulmonary hypertension.",
+    "hpo_terms": [
+      "HP:0002092"
+    ],
+    "marker_patterns": {
+      "bnp": "HIGH"
+    }
+  },
+  "Idiopathic Pulmonary Fibrosis Familial": {
+    "orpha_code": "2032",
+    "description": "Familial form of IPF.",
+    "hpo_terms": [
+      "HP:0002206",
+      "HP:0002094"
+    ],
+    "marker_patterns": {}
+  },
+  "Surfactant Metabolism Dysfunction": {
+    "orpha_code": "217563",
+    "description": "Severe respiratory distress in neonates/infants.",
+    "hpo_terms": [
+      "HP:0002098"
+    ],
+    "marker_patterns": {}
+  },
+  "Mounier-Kuhn Syndrome": {
+    "orpha_code": "3347",
+    "description": "Tracheobronchomegaly causing recurrent infections.",
+    "hpo_terms": [
+      "HP:0006538"
+    ],
+    "marker_patterns": {}
+  }
+}

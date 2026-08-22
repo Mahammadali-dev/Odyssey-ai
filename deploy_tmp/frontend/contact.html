@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Support | Odyssey - Rare Disease AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#004ac6',
+            'primary-hover': '#003ba1',
+            'primary-container': '#2563eb',
+            'primary-light': '#eff6ff',
+            'primary-subtle': '#dbeafe',
+            background: '#f7f9fb',
+            surface: '#ffffff',
+            'surface-subtle': '#f8fafc',
+            'text-main': '#0f172a',
+            'text-muted': '#475569',
+            'text-subtle': '#94a3b8',
+            border: '#e2e8f0',
+            'border-subtle': '#edf2f7',
+            accent: '#06b6d4',
+            whatsapp: '#25D366',
+            'whatsapp-dark': '#128C7E',
+            'whatsapp-light': '#dcf8c6',
+            danger: '#ef4444',
+            success: '#10b981',
+            warning: '#f59e0b',
+          },
+          fontFamily: {
+            syne: ['Syne', 'sans-serif'],
+            sans: ['DM Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: #f7f9fb;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-primary-subtle selection:text-primary">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-border/80 transition-all">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white shadow-sm shadow-primary/20 group-hover:scale-105 transition-transform">
+          <span class="material-symbols-outlined text-[20px]">medical_services</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="font-syne font-bold text-xl tracking-tight text-text-main">Odyssey</span>
+          <span class="font-mono text-[10px] font-semibold bg-primary-light text-primary border border-primary-subtle px-1.5 py-0.5 rounded-full uppercase tracking-wider">Beta</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-text-muted hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-lg">arrow_back</span>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 py-12 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto">
+      
+      <!-- Page Header -->
+      <div class="mb-10 text-center sm:text-left">
+        <div class="inline-flex items-center gap-1.5 font-mono text-xs font-semibold px-2.5 py-1 rounded-full bg-primary-light text-primary border border-primary-subtle mb-3">
+          <span class="material-symbols-outlined text-sm">support_agent</span>
+          <span>We're Here to Help</span>
+        </div>
+        <h1 class="font-syne text-3xl sm:text-4xl font-extrabold text-text-main tracking-tight mb-2">Contact Support</h1>
+        <p class="text-sm sm:text-base text-text-muted">Questions about our AI screening engine, research, or clinical partnerships? Reach out directly.</p>
+      </div>
+
+      <!-- Support Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
+        
+        <!-- Email Support Card -->
+        <div class="bg-white border border-border rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:border-primary/50 transition-colors group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-primary-light text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-2xl">mail</span>
+            </div>
+            <h3 class="font-syne font-bold text-lg text-text-main mb-1">Direct Email</h3>
+            <p class="text-xs text-text-muted mb-4">Send us questions, report technical issues, or request clinical collaboration.</p>
+            <p class="font-mono text-xs text-primary font-semibold select-all break-all mb-4">odyssey.health@gmail.com</p>
+          </div>
+          <a href="mailto:odyssey.health@gmail.com" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-semibold font-mono shadow-sm transition-all">
+            <span class="material-symbols-outlined text-sm">send</span>
+            <span>Write an Email</span>
+          </a>
+        </div>
+
+        <!-- WhatsApp Bot Card -->
+        <div class="bg-white border border-border rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:border-emerald-500/50 transition-colors group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-2xl">chat</span>
+            </div>
+            <h3 class="font-syne font-bold text-lg text-text-main mb-1">WhatsApp AI Bot</h3>
+            <p class="text-xs text-text-muted mb-4">Submit blood report photos directly on WhatsApp for instant AI triage on your phone.</p>
+            <div class="flex items-center gap-2 text-xs font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1.5 mb-4">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span>Available 24/7 &bull; Instant reply</span>
+            </div>
+          </div>
+          <a href="https://wa.me/?text=Hi%20Odyssey%2C%20I%20would%20like%20to%20screen%20a%20medical%20report" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold font-mono shadow-sm transition-all">
+            <span class="material-symbols-outlined text-sm">open_in_new</span>
+            <span>Launch WhatsApp Bot</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Response Time Guarantee Banner -->
+      <div class="bg-primary-light/60 border border-primary-subtle rounded-2xl p-4 sm:p-5 mb-12 flex items-center gap-4">
+        <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-2xl">schedule</span>
+        </div>
+        <div>
+          <h4 class="font-syne font-bold text-sm text-text-main">Guaranteed 24-Hour Response SLA</h4>
+          <p class="text-xs text-text-muted">All emails sent to <span class="font-mono text-text-main">odyssey.health@gmail.com</span> are personally reviewed by our clinical and engineering team within 24 hours.</p>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="space-y-6">
+        <div class="text-center sm:text-left">
+          <div class="inline-flex items-center gap-1.5 font-mono text-xs font-semibold px-2.5 py-1 rounded-full bg-surface-subtle text-text-muted border border-border mb-2">
+            <span class="material-symbols-outlined text-sm">quiz</span>
+            <span>Common Questions</span>
+          </div>
+          <h2 class="font-syne text-2xl font-extrabold text-text-main tracking-tight">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-3">
+
+          <!-- FAQ Item 1 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q1</span>
+              <h3 class="font-syne font-bold text-base text-text-main">Is my medical data stored on your servers?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              <strong>No.</strong> We operate under a strict zero-retention policy. Uploaded files (PDFs, images, texts) and extracted biomarkers are held exclusively in volatile RAM during active processing and are permanently purged the moment your screening results are returned.
+            </p>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q2</span>
+              <h3 class="font-syne font-bold text-base text-text-main">How accurate is Odyssey's screening engine?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              Odyssey delivers a <strong>93.6% top-10 screening accuracy</strong> across 510 rare and complex diseases in our validation benchmarks. The underlying machine learning model is trained on validated epidemiological cohorts from the CDC NHANES dataset combined with Orphanet clinical knowledge graphs.
+            </p>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q3</span>
+              <h3 class="font-syne font-bold text-base text-text-main">Can I use this instead of seeing a doctor?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              <strong>No, never.</strong> Odyssey is an informational screening and triage assistant designed to help shorten the multi-year diagnostic journey by generating questions and hypotheses. Only a licensed physician or specialist can evaluate your complete health profile and provide a medical diagnosis.
+            </p>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q4</span>
+              <h3 class="font-syne font-bold text-base text-text-main">What file formats do you support?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              Odyssey natively supports standard digital <strong>PDF documents</strong>, high-resolution smartphone photographs or scans (<strong>JPG, PNG</strong>), and raw lab exports (<strong>TXT</strong>). Our OCR engine automatically extracts analyte values and reference ranges.
+            </p>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q5</span>
+              <h3 class="font-syne font-bold text-base text-text-main">How does the WhatsApp bot work?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              Simply send a photo or document of your laboratory panel to our verified WhatsApp bot. The bot runs our OCR extraction and rare-disease screening models in the cloud, replying back in seconds with a formatted summary of detected anomalies and top candidate conditions.
+            </p>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="bg-white border border-border rounded-xl p-5 shadow-sm space-y-2">
+            <div class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-md bg-primary-light text-primary flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5">Q6</span>
+              <h3 class="font-syne font-bold text-base text-text-main">Is Odyssey free to use?</h3>
+            </div>
+            <p class="text-sm text-text-muted pl-9 leading-relaxed">
+              <strong>Yes!</strong> Odyssey is 100% free during our public beta. Our mission is to dismantle barriers to early rare disease detection so that no patient has to wait 7 years for diagnostic clarity.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="mt-20 border-t border-border bg-white text-text-muted">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="w-6 h-6 rounded bg-primary flex items-center justify-center text-white text-xs">
+              <span class="material-symbols-outlined text-sm">medical_services</span>
+            </div>
+            <span class="font-syne font-bold text-lg text-text-main">Odyssey</span>
+            <span class="font-mono text-[10px] font-semibold bg-primary-light text-primary border border-primary-subtle px-1.5 py-0.5 rounded-full">Beta</span>
+          </div>
+          <p class="text-sm text-text-muted max-w-sm">
+            Because nobody should wait 7 years for an answer. AI-driven rare disease triage and medical report pattern screening.
+          </p>
+          <p class="text-xs text-text-subtle font-medium">
+            Built with love in India &bull; v1.0.2
+          </p>
+        </div>
+        <div>
+          <h4 class="font-syne font-semibold text-xs text-text-main uppercase tracking-wider mb-3">Product</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html#quick-screen" class="hover:text-primary transition-colors">Quick Screen</a></li>
+            <li><a href="index.html#case-file" class="hover:text-primary transition-colors">Case File Triage</a></li>
+            <li><a href="index.html#whatsapp" class="hover:text-primary transition-colors">WhatsApp Bot</a></li>
+            <li><a href="safety.html" class="hover:text-primary transition-colors">Safety & Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-syne font-semibold text-xs text-text-main uppercase tracking-wider mb-3">Legal & Support</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-primary transition-colors">Terms of Service</a></li>
+            <li><a href="safety.html" class="hover:text-primary transition-colors">Safety Guidelines</a></li>
+            <li><a href="contact.html" class="text-primary font-medium">Contact Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 border-t border-border/60 flex flex-col sm:flex-row items-center justify-between text-xs text-text-subtle gap-4">
+        <p>&copy; 2024 Odyssey Health. For investigational & triage support only.</p>
+        <div class="flex items-center gap-4">
+          <a href="privacy.html" class="hover:text-text-muted transition-colors">Privacy</a>
+          <span>&bull;</span>
+          <a href="terms.html" class="hover:text-text-muted transition-colors">Terms</a>
+          <span>&bull;</span>
+          <a href="safety.html" class="hover:text-text-muted transition-colors">Safety</a>
+          <span>&bull;</span>
+          <a href="contact.html" class="hover:text-text-muted transition-colors">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
