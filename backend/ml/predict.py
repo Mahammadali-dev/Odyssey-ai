@@ -20,9 +20,16 @@ class MLPredictor:
         self.feature_names = []
         self.label_to_disease = {}
         
-        if os.path.exists(model_path) and os.path.exists(meta_path):
-            with open(model_path, "rb") as f:
-                self.model = pickle.load(f)
+        compact_path = os.path.join(model_dir, "xgboost_compact.npz")
+        
+        if (os.path.exists(compact_path) or os.path.exists(model_path)) and os.path.exists(meta_path):
+            if os.path.exists(compact_path):
+                # Same trees, ~10x less memory (see ml/compact_model.py)
+                from ml.compact_model import CompactModel
+                self.model = CompactModel(compact_path)
+            else:
+                with open(model_path, "rb") as f:
+                    self.model = pickle.load(f)
             with open(meta_path, "r", encoding="utf-8") as f:
                 self.metadata = json.load(f)
             

@@ -1,0 +1,7 @@
+.git
+*.exe
+backend/ml_models/*.pkl
+backend/real_data
+**/__pycache__
+.env
+**/.env
